@@ -1,0 +1,1279 @@
+Date;Workout Name;Exercise Name;Set Order;Weight;Weight Unit;Reps;RPE;Distance;Distance Unit;Seconds;Notes;Workout Notes;Workout Duration
+2025-01-28 12:00:00;Push Workout;Push-Up;1;0;kg;20;;;;0;;;1h 0m
+2025-01-28 12:00:00;Push Workout;Push-Up;2;0;kg;11;;;;0;;;1h 0m
+2025-01-28 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;12;kg;8;;;;0;;;1h 0m
+2025-01-28 12:00:00;Push Workout;Incline Bench Press (Dumbbell);2;12;kg;8;;;;0;;;1h 0m
+2025-01-28 12:00:00;Push Workout;Incline Bench Press (Dumbbell);3;10;kg;10;;;;0;;;1h 0m
+2025-01-28 12:00:00;Push Workout;Bench Press (Dumbbell);1;10;kg;8;;;;0;;;1h 0m
+2025-01-28 12:00:00;Push Workout;Bench Press (Dumbbell);2;10;kg;8;;;;0;;;1h 0m
+2025-01-28 12:00:00;Push Workout;Bench Press (Dumbbell);3;10;kg;8;;;;0;;;1h 0m
+2025-01-28 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;10;kg;10;;;;0;;;1h 0m
+2025-01-28 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;10;kg;7;;;;0;;;1h 0m
+2025-01-28 12:00:00;Push Workout;Shoulder Press (Dumbbell);3;10;kg;6;;;;0;;;1h 0m
+2025-01-28 12:00:00;Push Workout;Lateral Raise (Cable);1;5;kg;12;;;;0;;;1h 0m
+2025-01-28 12:00:00;Push Workout;Lateral Raise (Cable);2;5;kg;12;;;;0;;;1h 0m
+2025-01-28 12:00:00;Push Workout;Lateral Raise (Cable);3;5;kg;8;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Push-Up;1;0;kg;19;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Push-Up;2;0;kg;11;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Lat Pulldown (Cable);1;5;kg;15;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Lat Pulldown (Cable);2;6;kg;10;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Lat Pulldown (Cable);3;6;kg;7;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Seated Cable Row;1;5;kg;10;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Seated Cable Row;2;5;kg;7;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Seated Cable Row;3;4;kg;9;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Plank;1;0;kg;98;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Triceps Pushdown (Cable);1;10;kg;10;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Triceps Pushdown (Cable);2;10;kg;8;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Triceps Pushdown (Cable);3;10;kg;10;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Preacher Curl (Dumbbell);1;2,5;kg;8;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Preacher Curl (Dumbbell);2;2,5;kg;5;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Preacher Curl (Dumbbell);3;0;kg;7;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Triceps Pushdown (Cable);1;5;kg;15;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Triceps Pushdown (Cable);2;5;kg;15;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Triceps Pushdown (Cable);3;5;kg;15;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Triceps Pushdown (Cable);4;5;kg;15;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Triceps Pushdown (Cable);5;5;kg;16;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Hammer Curl (Dumbbell);1;7;kg;10;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Hammer Curl (Dumbbell);2;7;kg;6;;;;0;;;1h 0m
+2025-01-29 12:00:00;Push Workout;Hammer Curl (Dumbbell);3;5;kg;8;;;;0;;;1h 0m
+2025-02-04 12:00:00;Push Workout;Push-Up;1;0;kg;11;;;;0;;;1h 0m
+2025-02-04 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;12;kg;6;;;;0;;;1h 0m
+2025-02-04 12:00:00;Push Workout;Incline Bench Press (Dumbbell);2;12;kg;9;;;;0;;;1h 0m
+2025-02-04 12:00:00;Push Workout;Incline Bench Press (Dumbbell);3;12;kg;7;;;;0;;;1h 0m
+2025-02-04 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;10;kg;7;;;;0;;;1h 0m
+2025-02-04 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;10;kg;7;;;;0;;;1h 0m
+2025-02-04 12:00:00;Push Workout;Shoulder Press (Dumbbell);3;7;kg;7;;;;0;;;1h 0m
+2025-02-04 12:00:00;Push Workout;Dumbbell Fly;1;25;kg;7;;;;0;;;1h 0m
+2025-02-04 12:00:00;Push Workout;Dumbbell Fly;2;25;kg;6;;;;0;;;1h 0m
+2025-02-04 12:00:00;Push Workout;Dumbbell Fly;3;26;kg;6;;;;0;;;1h 0m
+2025-02-04 12:00:00;Push Workout;Lateral Raise (Cable);1;5;kg;10;;;;0;;;1h 0m
+2025-02-04 12:00:00;Push Workout;Lateral Raise (Cable);2;5;kg;10;;;;0;;;1h 0m
+2025-02-04 12:00:00;Push Workout;Lateral Raise (Cable);3;5;kg;8;;;;0;;;1h 0m
+2025-02-05 12:00:00;Pull Workout;Push-Up;1;0;kg;12;;;;0;;;1h 0m
+2025-02-05 12:00:00;Pull Workout;Lat Pulldown (Cable);1;25;kg;12;;;;0;;;1h 0m
+2025-02-05 12:00:00;Pull Workout;Lat Pulldown (Cable);2;25;kg;10;;;;0;;;1h 0m
+2025-02-05 12:00:00;Pull Workout;Lat Pulldown (Cable);3;25;kg;7;;;;0;;;1h 0m
+2025-02-05 12:00:00;Pull Workout;Seated Cable Row;1;25;kg;9;;;;0;;;1h 0m
+2025-02-05 12:00:00;Pull Workout;Seated Cable Row;2;25;kg;9;;;;0;;;1h 0m
+2025-02-05 12:00:00;Pull Workout;Seated Cable Row;3;5;kg;10;;;;0;;;1h 0m
+2025-02-05 12:00:00;Pull Workout;Seated Cable Row;1;10;kg;7;;;;0;;;1h 0m
+2025-02-05 12:00:00;Pull Workout;Seated Cable Row;2;10;kg;10;;;;0;;;1h 0m
+2025-02-05 12:00:00;Pull Workout;Plank;1;0;kg;110;;;;0;;;1h 0m
+2025-02-05 12:00:00;Pull Workout;Plank;2;0;kg;55;;;;0;;;1h 0m
+2025-02-07 12:00:00;Legs Workout;Leg Press;1;40;kg;15;;;;0;;;1h 0m
+2025-02-07 12:00:00;Legs Workout;Leg Press;2;55;kg;12;;;;0;;;1h 0m
+2025-02-07 12:00:00;Legs Workout;Leg Press;3;55;kg;12;;;;0;;;1h 0m
+2025-02-07 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;30;kg;9;;;;0;;;1h 0m
+2025-02-07 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;30;kg;13;;;;0;;;1h 0m
+2025-02-07 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;30;kg;13;;;;0;;;1h 0m
+2025-02-07 12:00:00;Legs Workout;Bulgarian Split Squat;1;10;kg;7;;;;0;;;1h 0m
+2025-02-07 12:00:00;Legs Workout;Bulgarian Split Squat;2;7;kg;7;;;;0;;;1h 0m
+2025-02-07 12:00:00;Legs Workout;Bulgarian Split Squat;3;7;kg;8;;;;0;;;1h 0m
+2025-02-07 12:00:00;Legs Workout;Lying Leg Raise;1;50;kg;12;;;;0;;;1h 0m
+2025-02-07 12:00:00;Legs Workout;Lying Leg Raise;2;45;kg;10;;;;0;;;1h 0m
+2025-02-07 12:00:00;Legs Workout;Lying Leg Raise;3;45;kg;11;;;;0;;;1h 0m
+2025-02-12 12:00:00;Pull Workout;Lat Pulldown (Cable);1;12;kg;11;;;;0;;;1h 0m
+2025-02-12 12:00:00;Pull Workout;Lat Pulldown (Cable);2;12;kg;9;;;;0;;;1h 0m
+2025-02-12 12:00:00;Pull Workout;Lat Pulldown (Cable);3;10;kg;10;;;;0;;;1h 0m
+2025-02-12 12:00:00;Pull Workout;Seated Cable Row;1;5;kg;12;;;;0;;;1h 0m
+2025-02-12 12:00:00;Pull Workout;Seated Cable Row;2;5;kg;8;;;;0;;;1h 0m
+2025-02-12 12:00:00;Pull Workout;Seated Cable Row;3;4;kg;9;;;;0;;;1h 0m
+2025-02-12 12:00:00;Pull Workout;Lat Pulldown (Cable);1;5;kg;11;;;;0;;;1h 0m
+2025-02-12 12:00:00;Pull Workout;Lat Pulldown (Cable);2;5;kg;11;;;;0;;;1h 0m
+2025-02-12 12:00:00;Pull Workout;Lat Pulldown (Cable);3;5;kg;6;;;;0;;;1h 0m
+2025-02-12 12:00:00;Pull Workout;Plank;1;0;kg;120;;;;0;;;1h 0m
+2025-02-12 12:00:00;Pull Workout;Plank;2;0;kg;55;;;;0;;;1h 0m
+2025-02-13 12:00:00;Legs Workout;Leg Press;1;60;kg;12;;;;0;;;1h 0m
+2025-02-13 12:00:00;Legs Workout;Leg Press;2;60;kg;13;;;;0;;;1h 0m
+2025-02-13 12:00:00;Legs Workout;Leg Press;3;60;kg;11;;;;0;;;1h 0m
+2025-02-13 12:00:00;Legs Workout;Leg Press;4;60;kg;12;;;;0;;;1h 0m
+2025-02-13 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;30;kg;12;;;;0;;;1h 0m
+2025-02-13 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;30;kg;13;;;;0;;;1h 0m
+2025-02-13 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;30;kg;12;;;;0;;;1h 0m
+2025-02-13 12:00:00;Legs Workout;Leg Extension (Machine);1;50;kg;11;;;;0;;;1h 0m
+2025-02-13 12:00:00;Legs Workout;Leg Extension (Machine);2;50;kg;10;;;;0;;;1h 0m
+2025-02-13 12:00:00;Legs Workout;Leg Extension (Machine);3;50;kg;10;;;;0;;;1h 0m
+2025-02-13 12:00:00;Legs Workout;Leg Extension (Machine);4;7;kg;5;;;;0;;;1h 0m
+2025-02-13 12:00:00;Legs Workout;Leg Extension (Machine);5;7;kg;6;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Push-Up;1;0;kg;15;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;12;kg;7;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Incline Bench Press (Dumbbell);2;12;kg;8;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Incline Bench Press (Dumbbell);3;12;kg;8;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;10;kg;10;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;10;kg;7;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Shoulder Press (Dumbbell);3;10;kg;6;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Rear Delt Fly (Dumbbell);1;25;kg;8;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Rear Delt Fly (Dumbbell);2;25;kg;9;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Rear Delt Fly (Dumbbell);3;25;kg;8;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Lateral Raise (Cable);1;5;kg;13;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Lateral Raise (Cable);2;5;kg;11;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Lateral Raise (Cable);3;5;kg;12;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Bench Press (Dumbbell);1;10;kg;8;;;;0;;;1h 0m
+2025-02-14 12:00:00;Push Workout;Bench Press (Dumbbell);2;10;kg;8;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Push-Up;1;0;kg;16;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Bench Press (Dumbbell);1;17;kg;8;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Bench Press (Dumbbell);2;15;kg;7;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Bench Press (Dumbbell);3;12;kg;7;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Shoulder Press (Dumbbell);1;12;kg;8;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Shoulder Press (Dumbbell);2;10;kg;9;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Shoulder Press (Dumbbell);3;10;kg;9;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Triceps Pushdown (Cable);1;40;kg;15;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Triceps Pushdown (Cable);2;40;kg;12;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Triceps Pushdown (Cable);3;40;kg;8;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Preacher Curl (Dumbbell);1;7;kg;8;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Preacher Curl (Dumbbell);2;7;kg;8;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Preacher Curl (Dumbbell);3;5;kg;9;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Seated Cable Row;1;32;kg;7;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Seated Cable Row;2;25;kg;9;;;;0;;;1h 0m
+2025-02-14 12:00:00;Custom Workout;Seated Cable Row;3;25;kg;7;;;;0;;;1h 0m
+2025-03-12 12:00:00;Push Workout;Push-Up;1;0;kg;14;;;;0;;;1h 0m
+2025-03-12 12:00:00;Push Workout;Bicep Curl (Cable);1;10;kg;10;;;;0;;;1h 0m
+2025-03-12 12:00:00;Push Workout;Bicep Curl (Cable);2;10;kg;11;;;;0;;;1h 0m
+2025-03-12 12:00:00;Push Workout;Bicep Curl (Cable);3;10;kg;11;;;;0;;;1h 0m
+2025-03-12 12:00:00;Push Workout;Bicep Curl (Barbell);1;2;kg;8;;;;0;;;1h 0m
+2025-03-12 12:00:00;Push Workout;Bicep Curl (Barbell);2;2;kg;6;;;;0;;;1h 0m
+2025-03-12 12:00:00;Push Workout;Bicep Curl (Barbell);3;2;kg;4;;;;0;;;1h 0m
+2025-03-12 12:00:00;Push Workout;Seated Cable Row;1;25;kg;8;;;;0;;;1h 0m
+2025-03-12 12:00:00;Push Workout;Seated Cable Row;2;25;kg;8;;;;0;;;1h 0m
+2025-03-12 12:00:00;Push Workout;Seated Cable Row;3;25;kg;8;;;;0;;;1h 0m
+2025-03-12 12:00:00;Push Workout;Lat Pulldown (Cable);1;32;kg;8;;;;0;;;1h 0m
+2025-03-12 12:00:00;Push Workout;Lat Pulldown (Cable);2;32;kg;10;;;;0;;;1h 0m
+2025-03-12 12:00:00;Push Workout;Lat Pulldown (Cable);3;25;kg;10;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Push-Up;1;0;kg;9;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;12;kg;10;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Incline Bench Press (Dumbbell);2;12;kg;9;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Incline Bench Press (Dumbbell);3;10;kg;8;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Bench Press (Dumbbell);1;10;kg;8;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Triceps Pushdown (Cable);1;40;kg;20;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Triceps Pushdown (Cable);2;40;kg;8;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Triceps Pushdown (Cable);3;35;kg;8;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Triceps Extension (Cable);1;5;kg;8;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Triceps Extension (Cable);2;5;kg;8;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Triceps Extension (Cable);3;5;kg;4;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;10;kg;8;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;10;kg;12;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Shoulder Press (Dumbbell);3;10;kg;5;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Lateral Raise (Cable);1;5;kg;8;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Lateral Raise (Cable);2;5;kg;8;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Rear Delt Fly (Dumbbell);1;60;kg;10;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Rear Delt Fly (Dumbbell);2;60;kg;5;;;;0;;;1h 0m
+2025-03-13 12:00:00;Push Workout;Rear Delt Fly (Dumbbell);3;50;kg;5;;;;0;;;1h 0m
+2025-03-19 12:00:00;Legs Workout;Leg Extension (Machine);1;23;kg;14;;;;0;;;1h 0m
+2025-03-19 12:00:00;Legs Workout;Leg Extension (Machine);2;23;kg;15;;;;0;;;1h 0m
+2025-03-19 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;27;kg;13;;;;0;;;1h 0m
+2025-03-19 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;27;kg;10;;;;0;;;1h 0m
+2025-03-19 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;23;kg;11;;;;0;;;1h 0m
+2025-03-19 12:00:00;Legs Workout;Lunge (Dumbbell);1;5;kg;14;;;;0;;;1h 0m
+2025-03-19 12:00:00;Legs Workout;Lunge (Dumbbell);2;5;kg;14;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Push-Up;1;0;kg;15;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Bench Press (Dumbbell);1;15;kg;8;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Bench Press (Dumbbell);2;15;kg;5;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Bench Press (Dumbbell);3;12;kg;7;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;10;kg;8;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;10;kg;7;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Shoulder Press (Dumbbell);3;10;kg;8;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Triceps Pushdown (Cable);1;40;kg;15;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Triceps Pushdown (Cable);2;35;kg;14;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Triceps Pushdown (Cable);1;25;kg;15;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Dumbbell Fly;1;60;kg;12;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Dumbbell Fly;2;60;kg;8;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Dumbbell Fly;3;55;kg;9;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Lateral Raise (Cable);1;5;kg;11;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Lateral Raise (Cable);2;5;kg;8;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Lateral Raise (Cable);3;5;kg;8;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Triceps Extension (Cable);1;5;kg;8;;;;0;;;1h 0m
+2025-03-21 12:00:00;Push Workout;Triceps Extension (Cable);2;5;kg;8;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Pull-Up;1;18;kg;4;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Pull-Up;2;23;kg;3;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Seated Cable Row;1;25;kg;10;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Seated Cable Row;2;25;kg;9;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;9;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Lat Pulldown (Cable);1;32;kg;6;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Lat Pulldown (Cable);2;25;kg;8;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Lat Pulldown (Cable);3;25;kg;9;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Preacher Curl (Dumbbell);1;7;kg;7;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Preacher Curl (Dumbbell);2;7;kg;3;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Preacher Curl (Dumbbell);3;5;kg;8;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Preacher Curl (Barbell);1;2;kg;8;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Preacher Curl (Barbell);2;2;kg;5;;;;0;;;1h 0m
+2025-03-24 12:00:00;Pull Workout;Preacher Curl (Barbell);3;0;kg;15;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Push-Up;1;0;kg;15;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;12;kg;9;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Incline Bench Press (Dumbbell);2;12;kg;7;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Incline Bench Press (Dumbbell);3;12;kg;6;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;10;kg;7;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;10;kg;5;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Shoulder Press (Dumbbell);3;7;kg;9;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Triceps Pushdown (Cable);1;25;kg;17;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Triceps Pushdown (Cable);2;25;kg;17;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Triceps Pushdown (Cable);3;25;kg;10;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Dumbbell Fly;1;60;kg;9;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Dumbbell Fly;2;60;kg;8;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Dumbbell Fly;3;50;kg;8;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Lateral Raise (Cable);1;5;kg;9;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Lateral Raise (Cable);2;5;kg;11;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Lateral Raise (Cable);3;5;kg;7;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Triceps Extension (Cable);1;5;kg;10;;;;0;;;1h 0m
+2025-04-11 12:00:00;Push Workout;Triceps Extension (Cable);2;5;kg;6;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Lat Pulldown (Cable);1;32;kg;12;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Lat Pulldown (Cable);2;32;kg;8;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Lat Pulldown (Cable);3;25;kg;10;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Seated Cable Row;1;25;kg;10;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Seated Cable Row;2;25;kg;7;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;5;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Preacher Curl (Dumbbell);1;7;kg;8;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Preacher Curl (Dumbbell);2;7;kg;3;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Preacher Curl (Dumbbell);3;5;kg;12;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Hammer Curl (Dumbbell);1;7;kg;4;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Hammer Curl (Dumbbell);2;5;kg;7;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Hammer Curl (Dumbbell);3;5;kg;7;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Wrist Curl (Barbell);1;2;kg;13;;;;0;;;1h 0m
+2025-04-14 12:00:00;Pull Workout;Wrist Curl (Barbell);2;2;kg;14;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Push-Up;1;0;kg;16;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Bench Press (Dumbbell);1;15;kg;8;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Bench Press (Dumbbell);2;15;kg;5;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Bench Press (Dumbbell);3;12;kg;8;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;10;kg;7;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;10;kg;7;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Shoulder Press (Dumbbell);3;7;kg;10;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Dumbbell Fly;1;60;kg;7;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Dumbbell Fly;2;50;kg;8;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Dumbbell Fly;3;50;kg;6;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Lateral Raise (Cable);1;5;kg;12;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Lateral Raise (Cable);2;5;kg;10;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Lateral Raise (Cable);3;5;kg;7;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Triceps Extension (Cable);1;5;kg;10;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Triceps Extension (Cable);2;5;kg;8;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Triceps Extension (Cable);3;5;kg;6;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Triceps Pushdown (Cable);1;25;kg;20;;;;0;;;1h 0m
+2025-04-15 12:00:00;Push Workout;Triceps Pushdown (Cable);2;25;kg;20;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Leg Press;1;25;kg;12;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Leg Press;2;25;kg;12;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Leg Press;3;25;kg;12;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Leg Press;4;25;kg;12;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Leg Press;5;25;kg;15;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Leg Press;6;25;kg;15;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Leg Press;7;25;kg;10;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;27;kg;11;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;27;kg;10;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;27;kg;7;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Leg Extension (Machine);1;23;kg;12;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Leg Extension (Machine);2;23;kg;11;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Leg Extension (Machine);3;23;kg;7;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Bulgarian Split Squat;1;5;kg;7;;;;0;;;1h 0m
+2025-04-16 12:00:00;Legs Workout;Bulgarian Split Squat;2;5;kg;7;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Push-Up;1;0;kg;16;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Bench Press (Dumbbell);1;15;kg;10;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Bench Press (Dumbbell);2;15;kg;6;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Bench Press (Dumbbell);3;12;kg;8;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;10;kg;10;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;10;kg;8;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Shoulder Press (Dumbbell);3;10;kg;8;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Triceps Extension (Cable);1;35;kg;16;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Triceps Extension (Cable);2;35;kg;13;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Triceps Extension (Cable);3;30;kg;16;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Triceps Pushdown (Cable);1;30;kg;20;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Triceps Pushdown (Cable);2;25;kg;20;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Triceps Pushdown (Cable);3;25;kg;10;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Lateral Raise (Cable);1;5;kg;12;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Lateral Raise (Cable);2;5;kg;11;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Lateral Raise (Cable);3;5;kg;7;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Dumbbell Fly;1;60;kg;12;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Dumbbell Fly;2;60;kg;8;;;;0;;;1h 0m
+2025-04-21 12:00:00;Push Workout;Dumbbell Fly;3;50;kg;7;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Leg Press;1;32;kg;12;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Leg Press;2;32;kg;12;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Leg Press;3;32;kg;10;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Leg Press;4;32;kg;10;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Leg Press;5;32;kg;10;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Leg Press;6;25;kg;20;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Leg Press;7;25;kg;20;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Leg Extension (Machine);1;23;kg;12;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Leg Extension (Machine);2;23;kg;10;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Leg Extension (Machine);3;18;kg;9;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;27;kg;10;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;27;kg;9;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;23;kg;9;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Bulgarian Split Squat;1;5;kg;10;;;;0;;;1h 0m
+2025-04-22 12:00:00;Legs Workout;Bulgarian Split Squat;2;5;kg;6;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Push-Up;1;0;kg;18;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Pull-Up;1;23;kg;6;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Pull-Up;2;23;kg;6;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;9;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;6;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;9;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Lat Pulldown (Cable);1;32;kg;8;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Lat Pulldown (Cable);2;25;kg;11;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Lat Pulldown (Cable);3;25;kg;10;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Preacher Curl (Dumbbell);1;7;kg;5;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Preacher Curl (Dumbbell);2;7;kg;5;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Preacher Curl (Dumbbell);3;7;kg;5;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Preacher Curl (Dumbbell);4;5;kg;10;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Hammer Curl (Dumbbell);1;7;kg;4;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Hammer Curl (Dumbbell);2;5;kg;7;;;;0;;;1h 0m
+2025-04-28 12:00:00;Pull Workout;Hammer Curl (Dumbbell);3;5;kg;10;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Push-Up;1;0;kg;17;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Chest Press (Machine);1;15;kg;12;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Chest Press (Machine);2;15;kg;7;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Chest Press (Machine);3;12;kg;10;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;10;kg;10;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;10;kg;7;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Shoulder Press (Dumbbell);3;7;kg;11;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Triceps Extension (Cable);1;35;kg;14;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Triceps Extension (Cable);2;35;kg;10;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Triceps Extension (Cable);3;30;kg;11;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Triceps Pushdown (Cable);1;30;kg;21;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Triceps Pushdown (Cable);2;30;kg;14;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Triceps Pushdown (Cable);3;25;kg;15;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Lateral Raise (Cable);1;5;kg;12;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Lateral Raise (Cable);2;5;kg;11;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Lateral Raise (Cable);3;5;kg;9;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Dumbbell Fly;1;60;kg;9;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Dumbbell Fly;2;50;kg;9;;;;0;;;1h 0m
+2025-04-29 12:00:00;Push Workout;Dumbbell Fly;3;50;kg;7;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Push-Up;1;0;kg;16;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Pull-Up;1;23;kg;7;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Pull-Up;2;23;kg;4;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;8;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;6;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;6;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Lat Pulldown (Cable);1;32;kg;8;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Lat Pulldown (Cable);2;25;kg;10;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Lat Pulldown (Cable);3;25;kg;11;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Preacher Curl (Dumbbell);1;7;kg;5;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Preacher Curl (Dumbbell);2;5;kg;11;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Preacher Curl (Dumbbell);3;5;kg;8;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Hammer Curl (Dumbbell);1;7;kg;4;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Hammer Curl (Dumbbell);2;5;kg;7;;;;0;;;1h 0m
+2025-05-08 12:00:00;Pull Workout;Hammer Curl (Dumbbell);3;5;kg;7;;;;0;;;1h 0m
+2025-05-12 12:00:00;Legs Workout;Leg Press;1;66;kg;12;;;;0;;;1h 0m
+2025-05-12 12:00:00;Legs Workout;Leg Press;2;66;kg;12;;;;0;;;1h 0m
+2025-05-12 12:00:00;Legs Workout;Leg Press;3;66;kg;5;;;;0;;;1h 0m
+2025-05-12 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;27;kg;8;;;;0;;;1h 0m
+2025-05-12 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;27;kg;7;;;;0;;;1h 0m
+2025-05-12 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;23;kg;10;;;;0;;;1h 0m
+2025-05-12 12:00:00;Legs Workout;Leg Extension (Machine);1;23;kg;10;;;;0;;;1h 0m
+2025-05-12 12:00:00;Legs Workout;Leg Extension (Machine);2;23;kg;9;;;;0;;;1h 0m
+2025-05-12 12:00:00;Legs Workout;Leg Extension (Machine);3;23;kg;9;;;;0;;;1h 0m
+2025-05-12 12:00:00;Legs Workout;Bulgarian Split Squat;1;7;kg;9;;;;0;;;1h 0m
+2025-05-12 12:00:00;Legs Workout;Bulgarian Split Squat;2;7;kg;7;;;;0;;;1h 0m
+2025-05-12 12:00:00;Legs Workout;Bulgarian Split Squat;3;5;kg;7;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Push-Up;1;0;kg;18;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;17;kg;8;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Incline Bench Press (Dumbbell);2;15;kg;7;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Incline Bench Press (Dumbbell);3;15;kg;4;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;10;kg;10;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;10;kg;9;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Shoulder Press (Dumbbell);3;10;kg;7;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Triceps Extension (Cable);1;35;kg;13;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Triceps Extension (Cable);2;35;kg;11;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Triceps Extension (Cable);3;30;kg;14;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Dumbbell Fly;1;60;kg;10;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Dumbbell Fly;2;60;kg;7;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Dumbbell Fly;3;50;kg;8;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Lateral Raise (Cable);1;5;kg;12;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Lateral Raise (Cable);2;5;kg;9;;;;0;;;1h 0m
+2025-05-13 12:00:00;Push Workout;Lateral Raise (Cable);3;5;kg;8;;;;0;;;1h 0m
+2025-05-15 12:00:00;Pull Workout;Push-Up;1;0;kg;16;;;;0;;;1h 0m
+2025-05-15 12:00:00;Pull Workout;Lat Pulldown (Cable);1;32;kg;5;;;;0;;;1h 0m
+2025-05-15 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;4;;;;0;;;1h 0m
+2025-05-15 12:00:00;Pull Workout;Seated Cable Row;2;25;kg;8;;;;0;;;1h 0m
+2025-05-15 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;6;;;;0;;;1h 0m
+2025-05-15 12:00:00;Pull Workout;Preacher Curl (Dumbbell);1;7;kg;7;;;;0;;;1h 0m
+2025-05-15 12:00:00;Pull Workout;Preacher Curl (Dumbbell);2;7;kg;4;;;;0;;;1h 0m
+2025-05-15 12:00:00;Pull Workout;Preacher Curl (Dumbbell);3;5;kg;12;;;;0;;;1h 0m
+2025-05-15 12:00:00;Pull Workout;Hammer Curl (Dumbbell);1;5;kg;12;;;;0;;;1h 0m
+2025-05-15 12:00:00;Pull Workout;Hammer Curl (Dumbbell);2;5;kg;10;;;;0;;;1h 0m
+2025-05-15 12:00:00;Pull Workout;Hammer Curl (Dumbbell);3;5;kg;7;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Push-Up;1;0;kg;16;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;17;kg;8;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Incline Bench Press (Dumbbell);2;15;kg;7;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Incline Bench Press (Dumbbell);3;15;kg;5;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;10;kg;9;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;10;kg;7;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Shoulder Press (Dumbbell);3;10;kg;5;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Triceps Extension (Cable);1;35;kg;15;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Triceps Extension (Cable);2;35;kg;10;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Triceps Extension (Cable);3;30;kg;10;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Triceps Pushdown (Cable);1;35;kg;14;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Triceps Pushdown (Cable);2;35;kg;9;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Triceps Pushdown (Cable);3;30;kg;13;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Dumbbell Fly;1;60;kg;9;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Dumbbell Fly;2;60;kg;7;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Dumbbell Fly;3;50;kg;12;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Lateral Raise (Cable);1;5;kg;12;;;;0;;;1h 0m
+2025-05-20 12:00:00;Push Workout;Lateral Raise (Cable);2;5;kg;9;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Push-Up;1;0;kg;10;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Pull-Up;1;0;kg;6;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Lat Pulldown (Cable);1;32;kg;14;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Lat Pulldown (Cable);2;32;kg;7;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Lat Pulldown (Cable);3;25;kg;14;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Seated Cable Row;1;25;kg;11;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Seated Cable Row;2;25;kg;9;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Seated Cable Row;3;25;kg;7;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Preacher Curl (Dumbbell);1;7;kg;7;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Preacher Curl (Dumbbell);2;7;kg;5;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Preacher Curl (Dumbbell);3;5;kg;9;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Hammer Curl (Dumbbell);1;5;kg;11;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Hammer Curl (Dumbbell);2;5;kg;8;;;;0;;;1h 0m
+2025-05-21 12:00:00;Push Workout;Hammer Curl (Dumbbell);3;5;kg;10;;;;0;;;1h 0m
+2025-06-02 12:00:00;Legs Workout;Leg Press;1;66;kg;11;;;;0;;;1h 0m
+2025-06-02 12:00:00;Legs Workout;Leg Press;2;66;kg;9;;;;0;;;1h 0m
+2025-06-02 12:00:00;Legs Workout;Leg Press;3;66;kg;5;;;;0;;;1h 0m
+2025-06-02 12:00:00;Legs Workout;Leg Press;4;59;kg;13;;;;0;;;1h 0m
+2025-06-02 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;27;kg;13;;;;0;;;1h 0m
+2025-06-02 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;27;kg;10;;;;0;;;1h 0m
+2025-06-02 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;27;kg;9;;;;0;;;1h 0m
+2025-06-02 12:00:00;Legs Workout;Leg Extension (Machine);1;27;kg;13;;;;0;;;1h 0m
+2025-06-02 12:00:00;Legs Workout;Leg Extension (Machine);2;27;kg;14;;;;0;;;1h 0m
+2025-06-02 12:00:00;Legs Workout;Leg Extension (Machine);3;27;kg;9;;;;0;;;1h 0m
+2025-06-02 12:00:00;Legs Workout;Bulgarian Split Squat;1;7;kg;7;;;;0;;;1h 0m
+2025-06-02 12:00:00;Legs Workout;Bulgarian Split Squat;2;7;kg;9;;;;0;;;1h 0m
+2025-06-02 12:00:00;Legs Workout;Bulgarian Split Squat;3;5;kg;8;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Push-Up;1;0;kg;16;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Bench Press (Dumbbell);1;17;kg;8;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Bench Press (Dumbbell);2;15;kg;8;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Bench Press (Dumbbell);3;12;kg;6;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Shoulder Press (Dumbbell);1;10;kg;12;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Shoulder Press (Dumbbell);2;10;kg;9;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Shoulder Press (Dumbbell);3;10;kg;10;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Seated Cable Row;1;25;kg;11;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Seated Cable Row;2;25;kg;9;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Seated Cable Row;3;25;kg;6;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Triceps Extension (Cable);1;35;kg;17;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Triceps Extension (Cable);2;35;kg;15;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Triceps Extension (Cable);3;35;kg;11;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Bicep Curl (Cable);1;7;kg;8;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Bicep Curl (Cable);2;7;kg;8;;;;0;;;1h 0m
+2025-06-06 12:00:00;Custom Workout;Bicep Curl (Cable);3;7;kg;5;;;;0;;;1h 0m
+2025-06-12 12:00:00;Legs Workout;Leg Press;1;66;kg;12;;;;0;;;1h 0m
+2025-06-12 12:00:00;Legs Workout;Leg Press;2;66;kg;10;;;;0;;;1h 0m
+2025-06-12 12:00:00;Legs Workout;Leg Press;3;66;kg;8;;;;0;;;1h 0m
+2025-06-12 12:00:00;Legs Workout;Leg Press;4;59;kg;12;;;;0;;;1h 0m
+2025-06-12 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;32;kg;12;;;;0;;;1h 0m
+2025-06-12 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;32;kg;5;;;;0;;;1h 0m
+2025-06-12 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;27;kg;8;;;;0;;;1h 0m
+2025-06-12 12:00:00;Legs Workout;Leg Extension (Machine);1;32;kg;9;;;;0;;;1h 0m
+2025-06-12 12:00:00;Legs Workout;Leg Extension (Machine);2;32;kg;9;;;;0;;;1h 0m
+2025-06-12 12:00:00;Legs Workout;Leg Extension (Machine);3;32;kg;6;;;;0;;;1h 0m
+2025-06-12 12:00:00;Legs Workout;Bulgarian Split Squat;1;8;kg;8;;;;0;;;1h 0m
+2025-06-12 12:00:00;Legs Workout;Bulgarian Split Squat;2;8;kg;8;;;;0;;;1h 0m
+2025-06-12 12:00:00;Legs Workout;Bulgarian Split Squat;3;8;kg;8;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Push-Up;1;0;kg;18;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Lat Pulldown (Cable);1;32;kg;8;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Lat Pulldown (Cable);2;32;kg;7;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Lat Pulldown (Cable);3;25;kg;8;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;6;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Seated Cable Row;2;25;kg;9;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;8;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Seated Cable Row;4;25;kg;7;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Preacher Curl (Dumbbell);1;7;kg;8;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Preacher Curl (Dumbbell);2;7;kg;4;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Preacher Curl (Dumbbell);3;5;kg;8;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Hammer Curl (Dumbbell);1;5;kg;4;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Hammer Curl (Dumbbell);1;5;kg;7;;;;0;;;1h 0m
+2025-06-16 12:00:00;Pull Workout;Hammer Curl (Dumbbell);2;5;kg;8;;;;0;;;1h 0m
+2025-06-17 12:00:00;Legs Workout;Leg Press;1;66;kg;13;;;;0;;;1h 0m
+2025-06-17 12:00:00;Legs Workout;Leg Press;2;66;kg;12;;;;0;;;1h 0m
+2025-06-17 12:00:00;Legs Workout;Leg Press;3;66;kg;11;;;;0;;;1h 0m
+2025-06-17 12:00:00;Legs Workout;Leg Press;4;66;kg;9;;;;0;;;1h 0m
+2025-06-17 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;32;kg;10;;;;0;;;1h 0m
+2025-06-17 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;32;kg;5;;;;0;;;1h 0m
+2025-06-17 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;28;kg;12;;;;0;;;1h 0m
+2025-06-17 12:00:00;Legs Workout;Leg Extension (Machine);1;32;kg;11;;;;0;;;1h 0m
+2025-06-17 12:00:00;Legs Workout;Leg Extension (Machine);2;32;kg;9;;;;0;;;1h 0m
+2025-06-17 12:00:00;Legs Workout;Leg Extension (Machine);3;32;kg;7;;;;0;;;1h 0m
+2025-06-17 12:00:00;Legs Workout;Bulgarian Split Squat;1;8;kg;10;;;;0;;;1h 0m
+2025-06-17 12:00:00;Legs Workout;Bulgarian Split Squat;2;8;kg;9;;;;0;;;1h 0m
+2025-06-17 12:00:00;Legs Workout;Bulgarian Split Squat;3;8;kg;8;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Push-Up;1;0;kg;18;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;17;kg;7;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Chest Press (Machine);1;32;kg;7;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Chest Press (Machine);2;32;kg;7;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Chest Press (Machine);3;27;kg;10;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Lateral Raise (Cable);1;7;kg;9;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Lateral Raise (Cable);2;7;kg;7;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Lateral Raise (Cable);3;7;kg;7;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Triceps Pushdown (Cable);1;40;kg;16;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Triceps Pushdown (Cable);2;40;kg;12;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Triceps Pushdown (Cable);3;40;kg;10;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Triceps Pushdown (Cable);1;35;kg;15;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Triceps Pushdown (Cable);2;35;kg;9;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Triceps Pushdown (Cable);3;30;kg;10;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Shoulder Press (Machine);1;23;kg;8;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Shoulder Press (Machine);2;23;kg;5;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Dumbbell Fly;1;60;kg;9;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Dumbbell Fly;2;60;kg;7;;;;0;;;1h 0m
+2025-06-18 12:00:00;Push Workout;Dumbbell Fly;3;50;kg;7;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Push-Up;1;0;kg;20;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Lat Pulldown (Cable);1;39;kg;7;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Lat Pulldown (Cable);2;32;kg;10;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Lat Pulldown (Cable);3;22;kg;8;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Seated Cable Row;1;32;kg;6;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Seated Cable Row;2;25;kg;7;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Seated Cable Row;3;25;kg;6;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Preacher Curl (Dumbbell);1;7;kg;8;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Preacher Curl (Dumbbell);2;7;kg;6;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Preacher Curl (Dumbbell);3;5;kg;10;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Hammer Curl (Dumbbell);1;7;kg;5;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Hammer Curl (Dumbbell);2;7;kg;5;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Pull-Up;1;23;kg;6;;;;0;;;1h 0m
+2025-06-23 12:00:00;Push Workout;Pull-Up;2;23;kg;3;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Leg Press;1;73;kg;8;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Leg Press;2;66;kg;11;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Leg Press;3;66;kg;9;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;32;kg;10;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;32;kg;6;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;27;kg;9;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Bulgarian Split Squat;1;12;kg;7;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Bulgarian Split Squat;2;12;kg;8;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Bulgarian Split Squat;3;8;kg;8;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Leg Extension (Machine);1;32;kg;9;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Leg Extension (Machine);2;32;kg;7;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Leg Extension (Machine);3;27;kg;10;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Lunge (Dumbbell);1;7;kg;7;;;;0;;;1h 0m
+2025-06-24 12:00:00;Legs Workout;Lunge (Dumbbell);2;7;kg;6;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Push-Up;1;0;kg;15;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;17;kg;8;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Incline Bench Press (Dumbbell);2;17;kg;9;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Chest Press (Machine);1;32;kg;7;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Chest Press (Machine);2;32;kg;9;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Chest Press (Machine);3;32;kg;8;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Lateral Raise (Cable);1;7;kg;10;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Lateral Raise (Cable);2;7;kg;9;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Lateral Raise (Cable);3;7;kg;7;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Triceps Extension (Cable);1;45;kg;15;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Triceps Extension (Cable);2;40;kg;15;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Triceps Extension (Cable);3;40;kg;9;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Triceps Pushdown (Cable);1;35;kg;18;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Triceps Pushdown (Cable);2;35;kg;15;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Triceps Pushdown (Cable);3;35;kg;9;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Dumbbell Fly;1;60;kg;12;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Dumbbell Fly;2;60;kg;10;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Dumbbell Fly;3;60;kg;6;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Shoulder Press (Machine);1;23;kg;11;;;;0;;;1h 0m
+2025-06-27 12:00:00;Push Workout;Shoulder Press (Machine);2;23;kg;6;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Push-Up;1;0;kg;16;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Bench Press (Dumbbell);1;17;kg;10;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Chest Press (Machine);1;32;kg;10;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Chest Press (Machine);2;32;kg;8;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Chest Press (Machine);3;32;kg;7;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Triceps Extension (Cable);1;45;kg;14;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Triceps Extension (Cable);2;40;kg;12;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Triceps Extension (Cable);3;40;kg;10;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Triceps Pushdown (Cable);1;35;kg;14;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Triceps Pushdown (Cable);2;35;kg;12;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Triceps Pushdown (Cable);3;35;kg;8;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Lateral Raise (Cable);1;7;kg;11;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Lateral Raise (Cable);2;7;kg;10;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Lateral Raise (Cable);3;7;kg;8;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Shoulder Press (Machine);1;23;kg;8;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Shoulder Press (Machine);2;23;kg;5;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Dumbbell Fly;1;60;kg;10;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Dumbbell Fly;2;60;kg;7;;;;0;;;1h 0m
+2025-07-02 12:00:00;Push Workout;Dumbbell Fly;3;50;kg;6;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Lat Pulldown (Cable);1;39;kg;8;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Lat Pulldown (Cable);2;32;kg;9;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Lat Pulldown (Cable);3;32;kg;8;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Seated Cable Row;1;32;kg;7;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Seated Cable Row;2;25;kg;8;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Seated Cable Row;3;25;kg;8;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Leg Press;1;66;kg;9;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Seated Leg Curl (Machine);1;32;kg;10;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Leg Extension (Machine);1;32;kg;8;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Preacher Curl (Dumbbell);1;7;kg;8;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Preacher Curl (Dumbbell);2;7;kg;5;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Preacher Curl (Dumbbell);3;5;kg;12;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Hammer Curl (Cable);1;40;kg;9;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Hammer Curl (Cable);2;40;kg;8;;;;0;;;1h 0m
+2025-07-03 12:00:00;Custom Workout;Hammer Curl (Cable);3;40;kg;6;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Leg Press;1;73;kg;10;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Leg Press;2;66;kg;9;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Leg Press;3;66;kg;9;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;32;kg;10;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;32;kg;5;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;27;kg;8;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Leg Extension (Machine);1;32;kg;10;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Leg Extension (Machine);2;32;kg;8;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Leg Extension (Machine);3;27;kg;10;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Bulgarian Split Squat;1;12;kg;9;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Bulgarian Split Squat;2;12;kg;8;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Bulgarian Split Squat;3;7;kg;8;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Lunge (Dumbbell);1;7;kg;8;;;;0;;;1h 0m
+2025-07-07 12:00:00;Legs Workout;Lunge (Dumbbell);2;7;kg;7;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;17;kg;10;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Chest Press (Machine);1;32;kg;11;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Chest Press (Machine);2;32;kg;9;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Chest Press (Machine);3;32;kg;7;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Lateral Raise (Cable);1;7;kg;7;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Lateral Raise (Cable);2;7;kg;7;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Lateral Raise (Cable);3;7;kg;6;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Lateral Raise (Cable);4;7;kg;6;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Lateral Raise (Cable);5;7;kg;6;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Triceps Extension (Cable);1;45;kg;15;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Triceps Extension (Cable);2;45;kg;9;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Triceps Extension (Cable);3;40;kg;14;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Triceps Pushdown (Cable);1;35;kg;17;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Triceps Pushdown (Cable);2;35;kg;14;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Triceps Pushdown (Cable);3;35;kg;11;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;23;kg;10;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;23;kg;5;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Dumbbell Fly;1;60;kg;12;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Dumbbell Fly;2;60;kg;9;;;;0;;;1h 0m
+2025-07-08 12:00:00;Push Workout;Dumbbell Fly;3;50;kg;8;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Lat Pulldown (Cable);1;39;kg;10;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Lat Pulldown (Cable);2;39;kg;6;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Lat Pulldown (Cable);3;32;kg;10;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;10;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;9;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;12;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Preacher Curl (Dumbbell);1;7;kg;8;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Preacher Curl (Dumbbell);2;7;kg;5;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Preacher Curl (Dumbbell);3;5;kg;12;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Bicep Curl (Cable);1;40;kg;10;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Bicep Curl (Cable);2;40;kg;9;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Wrist Curl (Barbell);1;35;kg;9;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Wrist Curl (Barbell);2;35;kg;8;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Pull-Up;1;28;kg;6;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Pull-Up;2;28;kg;4;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Leg Press;1;73;kg;11;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Leg Press;2;73;kg;10;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Leg Press;3;66;kg;11;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Seated Leg Curl (Machine);1;32;kg;11;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Seated Leg Curl (Machine);2;32;kg;10;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Seated Leg Curl (Machine);3;27;kg;10;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Leg Extension (Machine);1;32;kg;10;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Leg Extension (Machine);2;32;kg;9;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Leg Extension (Machine);3;27;kg;9;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Bulgarian Split Squat;1;12;kg;9;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Bulgarian Split Squat;2;12;kg;7;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Bulgarian Split Squat;3;8;kg;10;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Lunge (Dumbbell);1;7;kg;9;;;;0;;;1h 0m
+2025-07-20 12:00:00;Pull Workout;Lunge (Dumbbell);2;7;kg;7;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Leg Press;1;73;kg;11;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Leg Press;2;66;kg;12;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Leg Press;3;66;kg;12;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;32;kg;11;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;32;kg;7;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;27;kg;7;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Leg Extension (Machine);1;32;kg;10;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Leg Extension (Machine);2;32;kg;8;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Leg Extension (Machine);3;27;kg;8;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Bulgarian Split Squat;1;12;kg;9;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Bulgarian Split Squat;2;12;kg;6;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Bulgarian Split Squat;3;8;kg;7;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Lunge (Dumbbell);1;7;kg;8;;;;0;;;1h 0m
+2025-07-22 12:00:00;Legs Workout;Lunge (Dumbbell);2;7;kg;7;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Lat Pulldown (Cable);1;39;kg;8;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Lat Pulldown (Cable);2;39;kg;9;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Lat Pulldown (Cable);3;32;kg;9;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Seated Cable Row;1;32;kg;7;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Seated Cable Row;2;32;kg;7;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Seated Cable Row;3;25;kg;10;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Preacher Curl (Dumbbell);1;7;kg;7;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Preacher Curl (Dumbbell);2;7;kg;5;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Preacher Curl (Dumbbell);3;5;kg;8;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Hammer Curl (Cable);1;40;kg;7;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Bicep Curl (Dumbbell);1;5;kg;9;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Bicep Curl (Dumbbell);2;5;kg;9;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Pull-Up;1;23;kg;4;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Pull-Up;2;27;kg;3;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Pull-Up;3;27;kg;3;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Bench Press (Dumbbell);1;15;kg;8;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Chest Press (Machine);1;32;kg;10;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Chest Press (Machine);2;26;kg;10;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Triceps Pushdown (Cable);1;50;kg;11;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Triceps Pushdown (Cable);2;45;kg;13;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Triceps Pushdown (Cable);3;45;kg;13;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Triceps Pushdown (Cable);1;40;kg;9;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Triceps Pushdown (Cable);2;35;kg;11;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Triceps Pushdown (Cable);3;30;kg;10;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Lateral Raise (Cable);1;7;kg;11;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Lateral Raise (Cable);2;7;kg;8;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Lateral Raise (Cable);3;7;kg;6;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Shoulder Press (Machine);1;23;kg;8;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Shoulder Press (Machine);2;23;kg;7;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Dumbbell Fly;1;70;kg;8;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Dumbbell Fly;2;60;kg;6;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Dumbbell Fly;3;50;kg;6;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Lat Pulldown (Cable);1;39;kg;8;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Lat Pulldown (Cable);2;39;kg;9;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Lat Pulldown (Cable);3;39;kg;6;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Seated Cable Row;1;32;kg;7;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Seated Cable Row;2;28;kg;9;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Seated Cable Row;3;28;kg;9;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Preacher Curl (Dumbbell);1;7;kg;8;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Preacher Curl (Dumbbell);2;7;kg;4;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Preacher Curl (Dumbbell);3;5;kg;10;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Bicep Curl (Cable);1;40;kg;7;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Bicep Curl (Cable);2;40;kg;6;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Wrist Curl (Barbell);1;40;kg;5;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Wrist Curl (Barbell);2;35;kg;7;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Pull-Up;1;28;kg;6;;;;0;;;1h 0m
+2025-07-24 12:00:00;Push Workout;Pull-Up;2;28;kg;3;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;17;kg;10;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Incline Bench Press (Dumbbell);2;15;kg;8;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Lateral Raise (Cable);1;7;kg;11;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Lateral Raise (Cable);2;7;kg;10;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Lateral Raise (Cable);3;7;kg;7;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Triceps Extension (Cable);1;50;kg;14;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Triceps Extension (Cable);2;50;kg;11;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Triceps Extension (Cable);3;45;kg;13;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Triceps Pushdown (Cable);1;40;kg;10;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Triceps Pushdown (Cable);2;40;kg;9;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Triceps Pushdown (Cable);3;35;kg;10;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Chest Press (Machine);1;36;kg;10;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Chest Press (Machine);2;36;kg;7;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Chest Press (Machine);3;32;kg;9;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;23;kg;8;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;23;kg;5;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Dumbbell Fly;1;70;kg;7;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Dumbbell Fly;2;60;kg;6;;;;0;;;1h 0m
+2025-08-01 12:00:00;Push Workout;Dumbbell Fly;3;50;kg;7;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Leg Press;1;72;kg;12;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Leg Press;2;72;kg;8;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Leg Press;3;66;kg;12;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;32;kg;11;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;32;kg;9;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;27;kg;10;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Leg Extension (Machine);1;32;kg;11;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Leg Extension (Machine);2;32;kg;8;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Leg Extension (Machine);3;28;kg;9;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Bulgarian Split Squat;1;12;kg;8;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Bulgarian Split Squat;2;12;kg;10;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Bulgarian Split Squat;3;8;kg;10;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Lunge (Dumbbell);1;7;kg;10;;;;0;;;1h 0m
+2025-08-05 12:00:00;Legs Workout;Lunge (Dumbbell);2;7;kg;8;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Lat Pulldown (Cable);1;39;kg;11;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Lat Pulldown (Cable);2;39;kg;9;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Lat Pulldown (Cable);3;39;kg;7;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;9;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;8;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Seated Cable Row;3;28;kg;12;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Preacher Curl (Dumbbell);1;7;kg;8;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Preacher Curl (Dumbbell);2;7;kg;6;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Preacher Curl (Dumbbell);3;5;kg;11;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Bicep Curl (Cable);1;40;kg;8;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Bicep Curl (Cable);2;40;kg;7;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Wrist Curl (Barbell);1;35;kg;9;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Wrist Curl (Barbell);2;35;kg;6;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Pull-Up;1;28;kg;7;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Pull-Up;2;28;kg;4;;;;0;;;1h 0m
+2025-08-06 12:00:00;Pull Workout;Pull-Up;3;32;kg;7;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Bench Press (Dumbbell);1;17;kg;10;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Bench Press (Dumbbell);2;15;kg;7;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Chest Press (Machine);1;36;kg;9;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Chest Press (Machine);2;36;kg;10;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Chest Press (Machine);3;32;kg;8;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Triceps Extension (Cable);1;50;kg;14;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Triceps Extension (Cable);2;50;kg;13;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Triceps Extension (Cable);3;45;kg;15;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Triceps Pushdown (Cable);1;40;kg;10;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Triceps Pushdown (Cable);2;40;kg;11;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Triceps Pushdown (Cable);3;35;kg;12;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Lateral Raise (Cable);1;7;kg;11;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Lateral Raise (Cable);2;7;kg;10;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Lateral Raise (Cable);3;7;kg;6;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Shoulder Press (Machine);1;23;kg;9;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Shoulder Press (Machine);2;23;kg;6;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Dumbbell Fly;1;70;kg;8;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Dumbbell Fly;2;60;kg;8;;;;0;;;1h 0m
+2025-08-22 12:00:00;Push Workout;Dumbbell Fly;3;60;kg;7;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Lat Pulldown (Cable);1;39;kg;12;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Lat Pulldown (Cable);2;39;kg;6;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Lat Pulldown (Cable);3;32;kg;10;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;11;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;6;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;10;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Preacher Curl (Dumbbell);1;7;kg;9;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Preacher Curl (Dumbbell);2;7;kg;4;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Preacher Curl (Dumbbell);3;5;kg;11;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Bicep Curl (Cable);1;40;kg;11;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Bicep Curl (Cable);2;40;kg;9;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Wrist Curl (Barbell);1;35;kg;9;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Wrist Curl (Barbell);2;35;kg;7;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Pull-Up;1;27;kg;6;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Pull-Up;2;32;kg;6;;;;0;;;1h 0m
+2025-08-25 12:00:00;Pull Workout;Pull-Up;3;32;kg;5;;;;0;;;1h 0m
+2025-08-26 12:00:00;Legs Workout;Leg Press;1;73;kg;11;;;;0;;;1h 0m
+2025-08-26 12:00:00;Legs Workout;Leg Press;2;73;kg;11;;;;0;;;1h 0m
+2025-08-26 12:00:00;Legs Workout;Leg Press;3;66;kg;15;;;;0;;;1h 0m
+2025-08-26 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;32;kg;10;;;;0;;;1h 0m
+2025-08-26 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;32;kg;6;;;;0;;;1h 0m
+2025-08-26 12:00:00;Legs Workout;Leg Extension (Machine);1;32;kg;12;;;;0;;;1h 0m
+2025-08-26 12:00:00;Legs Workout;Leg Extension (Machine);2;32;kg;10;;;;0;;;1h 0m
+2025-08-26 12:00:00;Legs Workout;Leg Extension (Machine);3;32;kg;10;;;;0;;;1h 0m
+2025-08-26 12:00:00;Legs Workout;Bulgarian Split Squat;1;12;kg;9;;;;0;;;1h 0m
+2025-08-26 12:00:00;Legs Workout;Bulgarian Split Squat;2;12;kg;7;;;;0;;;1h 0m
+2025-08-26 12:00:00;Legs Workout;Bulgarian Split Squat;3;8;kg;11;;;;0;;;1h 0m
+2025-08-26 12:00:00;Legs Workout;Lunge (Dumbbell);1;7;kg;9;;;;0;;;1h 0m
+2025-08-26 12:00:00;Legs Workout;Lunge (Dumbbell);2;7;kg;7;;;;0;;;1h 0m
+2025-09-10 12:00:00;Arms Workout;Preacher Curl (Dumbbell);1;7;kg;9;;;;0;;;1h 0m
+2025-09-10 12:00:00;Arms Workout;Preacher Curl (Dumbbell);2;7;kg;8;;;;0;;;1h 0m
+2025-09-10 12:00:00;Arms Workout;Preacher Curl (Dumbbell);3;7;kg;6;;;;0;;;1h 0m
+2025-09-10 12:00:00;Arms Workout;Triceps Extension (Cable);1;45;kg;15;;;;0;;;1h 0m
+2025-09-10 12:00:00;Arms Workout;Triceps Extension (Cable);2;45;kg;15;;;;0;;;1h 0m
+2025-09-10 12:00:00;Arms Workout;Triceps Extension (Cable);3;40;kg;17;;;;0;;;1h 0m
+2025-09-10 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;40;kg;12;;;;0;;;1h 0m
+2025-09-10 12:00:00;Arms Workout;Triceps Pushdown (Cable);2;35;kg;14;;;;0;;;1h 0m
+2025-09-10 12:00:00;Arms Workout;Triceps Pushdown (Cable);3;35;kg;15;;;;0;;;1h 0m
+2025-09-10 12:00:00;Arms Workout;Bicep Curl (Cable);1;40;kg;12;;;;0;;;1h 0m
+2025-09-10 12:00:00;Arms Workout;Bicep Curl (Cable);2;40;kg;8;;;;0;;;1h 0m
+2025-09-10 12:00:00;Arms Workout;Wrist Curl (Barbell);1;35;kg;12;;;;0;;;1h 0m
+2025-09-10 12:00:00;Arms Workout;Wrist Curl (Barbell);2;35;kg;8;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Lat Pulldown (Cable);1;39;kg;9;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Lat Pulldown (Cable);2;32;kg;10;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Lat Pulldown (Cable);3;32;kg;8;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;7;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Seated Cable Row;2;25;kg;9;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;10;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Lat Pulldown (Cable);1;32;kg;8;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Lat Pulldown (Cable);2;32;kg;7;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Lat Pulldown (Cable);3;32;kg;7;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Rear Delt Fly (Dumbbell);1;50;kg;8;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Rear Delt Fly (Dumbbell);2;50;kg;7;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Rear Delt Fly (Dumbbell);3;40;kg;6;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Pull-Up;1;32;kg;7;;;;0;;;1h 0m
+2025-09-12 12:00:00;Pull Workout;Pull-Up;2;32;kg;6;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Lat Pulldown (Cable);1;32;kg;10;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Lat Pulldown (Cable);2;32;kg;8;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Lat Pulldown (Cable);3;32;kg;5;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Seated Cable Row;1;25;kg;8;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Seated Cable Row;2;25;kg;7;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;6;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Seated Cable Row;1;25;kg;10;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Seated Cable Row;2;25;kg;8;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;8;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Rear Delt Fly (Dumbbell);1;20;kg;10;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Rear Delt Fly (Dumbbell);2;20;kg;8;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Rear Delt Fly (Dumbbell);3;20;kg;11;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Pull-Up;1;32;kg;7;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Pull-Up;2;32;kg;4;;;;0;;;1h 0m
+2025-09-21 12:00:00;Pull Workout;Pull-Up;3;36;kg;5;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Lat Pulldown (Cable);1;32;kg;13;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Lat Pulldown (Cable);2;32;kg;11;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Lat Pulldown (Cable);3;32;kg;9;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Seated Cable Row;1;25;kg;10;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Seated Cable Row;2;25;kg;12;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;10;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;10;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;8;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;11;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Rear Delt Fly (Dumbbell);1;50;kg;8;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Rear Delt Fly (Dumbbell);2;40;kg;11;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Rear Delt Fly (Dumbbell);3;40;kg;8;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Pull-Up;1;32;kg;7;;;;0;;;1h 0m
+2025-10-03 12:00:00;Pull Workout;Pull-Up;2;32;kg;6;;;;0;;;1h 0m
+2025-10-22 12:00:00;Arms Workout;Preacher Curl (Dumbbell);1;7;kg;8;;;;0;;;1h 0m
+2025-10-22 12:00:00;Arms Workout;Preacher Curl (Dumbbell);2;7;kg;7;;;;0;;;1h 0m
+2025-10-22 12:00:00;Arms Workout;Preacher Curl (Dumbbell);3;5;kg;14;;;;0;;;1h 0m
+2025-10-22 12:00:00;Arms Workout;Triceps Extension (Cable);1;50;kg;14;;;;0;;;1h 0m
+2025-10-22 12:00:00;Arms Workout;Triceps Extension (Cable);2;45;kg;15;;;;0;;;1h 0m
+2025-10-22 12:00:00;Arms Workout;Triceps Extension (Cable);3;40;kg;18;;;;0;;;1h 0m
+2025-10-22 12:00:00;Arms Workout;Bicep Curl (Cable);1;40;kg;10;;;;0;;;1h 0m
+2025-10-22 12:00:00;Arms Workout;Bicep Curl (Cable);2;40;kg;9;;;;0;;;1h 0m
+2025-10-22 12:00:00;Arms Workout;Reverse Curl (Barbell);1;35;kg;8;;;;0;;;1h 0m
+2025-10-22 12:00:00;Arms Workout;Reverse Curl (Barbell);2;35;kg;8;;;;0;;;1h 0m
+2025-10-22 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;40;kg;15;;;;0;;;1h 0m
+2025-10-22 12:00:00;Arms Workout;Triceps Pushdown (Cable);2;40;kg;15;;;;0;;;1h 0m
+2025-10-22 12:00:00;Arms Workout;Triceps Pushdown (Cable);3;40;kg;9;;;;0;;;1h 0m
+2025-10-29 12:00:00;Push Workout;Chest Press (Machine);1;15;kg;13;;;;0;;;1h 0m
+2025-10-29 12:00:00;Push Workout;Chest Press (Machine);2;15;kg;12;;;;0;;;1h 0m
+2025-10-29 12:00:00;Push Workout;Chest Press (Machine);1;36;kg;8;;;;0;;;1h 0m
+2025-10-29 12:00:00;Push Workout;Chest Press (Machine);2;36;kg;6;;;;0;;;1h 0m
+2025-10-29 12:00:00;Push Workout;Chest Press (Machine);3;32;kg;10;;;;0;;;1h 0m
+2025-10-29 12:00:00;Push Workout;Lateral Raise (Cable);1;7;kg;10;;;;0;;;1h 0m
+2025-10-29 12:00:00;Push Workout;Lateral Raise (Cable);2;7;kg;7;;;;0;;;1h 0m
+2025-10-29 12:00:00;Push Workout;Lateral Raise (Cable);3;5;kg;10;;;;0;;;1h 0m
+2025-10-29 12:00:00;Push Workout;Dumbbell Fly;1;60;kg;10;;;;0;;;1h 0m
+2025-10-29 12:00:00;Push Workout;Dumbbell Fly;2;60;kg;8;;;;0;;;1h 0m
+2025-10-29 12:00:00;Push Workout;Dumbbell Fly;3;50;kg;10;;;;0;;;1h 0m
+2025-10-29 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;23;kg;9;;;;0;;;1h 0m
+2025-10-29 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;23;kg;5;;;;0;;;1h 0m
+2025-10-30 12:00:00;Legs Workout;Leg Press;1;66;kg;15;;;;0;;;1h 0m
+2025-10-30 12:00:00;Legs Workout;Leg Press;2;66;kg;11;;;;0;;;1h 0m
+2025-10-30 12:00:00;Legs Workout;Leg Press;3;66;kg;11;;;;0;;;1h 0m
+2025-10-30 12:00:00;Legs Workout;Bulgarian Split Squat;1;12;kg;8;;;;0;;;1h 0m
+2025-10-30 12:00:00;Legs Workout;Bulgarian Split Squat;2;12;kg;7;;;;0;;;1h 0m
+2025-10-30 12:00:00;Legs Workout;Bulgarian Split Squat;3;8;kg;10;;;;0;;;1h 0m
+2025-10-30 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;32;kg;10;;;;0;;;1h 0m
+2025-10-30 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;32;kg;10;;;;0;;;1h 0m
+2025-10-30 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;32;kg;5;;;;0;;;1h 0m
+2025-10-30 12:00:00;Legs Workout;Leg Extension (Machine);1;32;kg;9;;;;0;;;1h 0m
+2025-10-30 12:00:00;Legs Workout;Leg Extension (Machine);2;32;kg;10;;;;0;;;1h 0m
+2025-10-30 12:00:00;Legs Workout;Leg Extension (Machine);3;32;kg;8;;;;0;;;1h 0m
+2025-11-10 12:00:00;Legs Workout;Bulgarian Split Squat;1;12;kg;9;;;;0;;;1h 0m
+2025-11-10 12:00:00;Legs Workout;Bulgarian Split Squat;2;12;kg;8;;;;0;;;1h 0m
+2025-11-10 12:00:00;Legs Workout;Bulgarian Split Squat;3;8;kg;10;;;;0;;;1h 0m
+2025-11-10 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;36;kg;10;;;;0;;;1h 0m
+2025-11-10 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;36;kg;6;;;;0;;;1h 0m
+2025-11-10 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;32;kg;8;;;;0;;;1h 0m
+2025-11-10 12:00:00;Legs Workout;Leg Extension (Machine);1;36;kg;10;;;;0;;;1h 0m
+2025-11-10 12:00:00;Legs Workout;Leg Extension (Machine);2;36;kg;9;;;;0;;;1h 0m
+2025-11-10 12:00:00;Legs Workout;Leg Extension (Machine);3;32;kg;9;;;;0;;;1h 0m
+2025-11-13 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;50;kg;15;;;;0;;;1h 0m
+2025-11-13 12:00:00;Arms Workout;Triceps Pushdown (Cable);2;45;kg;20;;;;0;;;1h 0m
+2025-11-13 12:00:00;Arms Workout;Bicep Curl (Cable);1;40;kg;10;;;;0;;;1h 0m
+2025-11-13 12:00:00;Arms Workout;Bicep Curl (Cable);2;40;kg;11;;;;0;;;1h 0m
+2025-11-13 12:00:00;Arms Workout;Wrist Curl (Barbell);1;35;kg;11;;;;0;;;1h 0m
+2025-11-13 12:00:00;Arms Workout;Wrist Curl (Barbell);2;35;kg;11;;;;0;;;1h 0m
+2025-11-13 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;70;kg;8;;;;0;;;1h 0m
+2025-11-13 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;9;kg;12;;;;0;;;1h 0m
+2025-11-13 12:00:00;Arms Workout;Triceps Pushdown (Cable);2;9;kg;10;;;;0;;;1h 0m
+2025-11-13 12:00:00;Arms Workout;Preacher Curl (Dumbbell);1;7;kg;11;;;;0;;;1h 0m
+2025-11-13 12:00:00;Arms Workout;Preacher Curl (Dumbbell);2;7;kg;8;;;;0;;;1h 0m
+2025-11-13 12:00:00;Arms Workout;Preacher Curl (Dumbbell);3;5;kg;10;;;;0;;;1h 0m
+2026-01-25 12:00:00;Legs Workout;Leg Press;1;50;kg;12;;;;0;;;1h 0m
+2026-01-25 12:00:00;Legs Workout;Leg Press;2;50;kg;14;;;;0;;;1h 0m
+2026-01-25 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;32;kg;14;;;;0;;;1h 0m
+2026-01-25 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;32;kg;12;;;;0;;;1h 0m
+2026-01-25 12:00:00;Legs Workout;Leg Extension (Machine);1;36;kg;14;;;;0;;;1h 0m
+2026-01-25 12:00:00;Legs Workout;Leg Extension (Machine);2;36;kg;11;;;;0;;;1h 0m
+2026-01-25 12:00:00;Legs Workout;Bicep Curl (Cable);1;7;kg;10;;;;0;;;1h 0m
+2026-01-25 12:00:00;Legs Workout;Bicep Curl (Cable);2;7;kg;6;;;;0;;;1h 0m
+2026-01-25 12:00:00;Legs Workout;Triceps Pushdown (Cable);1;45;kg;10;;;;0;;;1h 0m
+2026-01-25 12:00:00;Legs Workout;Triceps Pushdown (Cable);2;45;kg;10;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Lat Pulldown (Cable);1;32;kg;11;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Lat Pulldown (Cable);2;32;kg;9;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Lat Pulldown (Cable);3;32;kg;8;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Seated Cable Row;1;25;kg;10;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Seated Cable Row;2;25;kg;8;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Seated Cable Row;3;25;kg;7;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;7;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;5;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Bicep Curl (Cable);1;40;kg;11;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Bicep Curl (Cable);2;40;kg;5;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Bicep Curl (Cable);1;35;kg;10;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Bicep Curl (Cable);2;35;kg;7;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Preacher Curl (Dumbbell);1;7;kg;3;;;;0;;;1h 0m
+2026-02-19 12:00:00;Pull Workout;Preacher Curl (Dumbbell);2;5;kg;7;;;;0;;;1h 0m
+2026-03-03 12:00:00;Legs Workout;Leg Press;1;66;kg;13;;;;0;;;1h 0m
+2026-03-03 12:00:00;Legs Workout;Leg Press;2;66;kg;10;;;;0;;;1h 0m
+2026-03-03 12:00:00;Legs Workout;Bulgarian Split Squat;1;8;kg;9;;;;0;;;1h 0m
+2026-03-03 12:00:00;Legs Workout;Bulgarian Split Squat;2;8;kg;8;;;;0;;;1h 0m
+2026-03-03 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;32;kg;11;;;;0;;;1h 0m
+2026-03-03 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;32;kg;8;;;;0;;;1h 0m
+2026-03-03 12:00:00;Legs Workout;Leg Extension (Machine);1;32;kg;11;;;;0;;;1h 0m
+2026-03-03 12:00:00;Legs Workout;Leg Extension (Machine);2;32;kg;8;;;;0;;;1h 0m
+2026-03-10 12:00:00;Legs Workout;Bulgarian Split Squat;1;10;kg;6;;;;0;;;1h 0m
+2026-03-10 12:00:00;Legs Workout;Bulgarian Split Squat;2;10;kg;9;;;;0;;;1h 0m
+2026-03-10 12:00:00;Legs Workout;Bulgarian Split Squat;3;10;kg;9;;;;0;;;1h 0m
+2026-03-10 12:00:00;Legs Workout;Leg Press;1;73;kg;8;;;;0;;;1h 0m
+2026-03-10 12:00:00;Legs Workout;Leg Press;2;66;kg;12;;;;0;;;1h 0m
+2026-03-10 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;32;kg;13;;;;0;;;1h 0m
+2026-03-10 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;32;kg;10;;;;0;;;1h 0m
+2026-03-10 12:00:00;Legs Workout;Leg Extension (Machine);1;36;kg;8;;;;0;;;1h 0m
+2026-03-10 12:00:00;Legs Workout;Leg Extension (Machine);2;32;kg;10;;;;0;;;1h 0m
+2026-03-11 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;50;kg;18;;;;0;;;1h 0m
+2026-03-11 12:00:00;Arms Workout;Triceps Pushdown (Cable);2;50;kg;18;;;;0;;;1h 0m
+2026-03-11 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;9;kg;10;;;;0;;;1h 0m
+2026-03-11 12:00:00;Arms Workout;Triceps Pushdown (Cable);2;9;kg;9;;;;0;;;1h 0m
+2026-03-11 12:00:00;Arms Workout;Bicep Curl (Cable);1;40;kg;11;;;;0;;;1h 0m
+2026-03-11 12:00:00;Arms Workout;Bicep Curl (Cable);2;40;kg;11;;;;0;;;1h 0m
+2026-03-11 12:00:00;Arms Workout;Wrist Curl (Barbell);1;35;kg;8;;;;0;;;1h 0m
+2026-03-11 12:00:00;Arms Workout;Wrist Curl (Barbell);2;35;kg;9;;;;0;;;1h 0m
+2026-03-11 12:00:00;Arms Workout;Preacher Curl (Dumbbell);1;7;kg;5;;;;0;;;1h 0m
+2026-03-20 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;17;kg;8;;;;0;;;1h 0m
+2026-03-20 12:00:00;Push Workout;Incline Bench Press (Dumbbell);2;15;kg;10;;;;0;;;1h 0m
+2026-03-20 12:00:00;Push Workout;Dumbbell Fly;1;70;kg;10;;;;0;;;1h 0m
+2026-03-20 12:00:00;Push Workout;Dumbbell Fly;2;70;kg;7;;;;0;;;1h 0m
+2026-03-20 12:00:00;Push Workout;Lateral Raise (Cable);1;7;kg;12;;;;0;;;1h 0m
+2026-03-20 12:00:00;Push Workout;Lateral Raise (Cable);2;7;kg;7;;;;0;;;1h 0m
+2026-03-20 12:00:00;Push Workout;Chest Press (Machine);1;36;kg;10;;;;0;;;1h 0m
+2026-03-20 12:00:00;Push Workout;Chest Press (Machine);2;36;kg;5;;;;0;;;1h 0m
+2026-03-23 12:00:00;Pull Workout;Pull-Up;1;23;kg;4;;;;0;;;1h 0m
+2026-03-23 12:00:00;Pull Workout;Pull-Up;2;27;kg;6;;;;0;;;1h 0m
+2026-03-23 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;13;;;;0;;;1h 0m
+2026-03-23 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;9;;;;0;;;1h 0m
+2026-03-23 12:00:00;Pull Workout;Lat Pulldown (Cable);1;32;kg;10;;;;0;;;1h 0m
+2026-03-23 12:00:00;Pull Workout;Lat Pulldown (Cable);2;32;kg;8;;;;0;;;1h 0m
+2026-03-23 12:00:00;Pull Workout;Lat Pulldown (Cable);1;32;kg;10;;;;0;;;1h 0m
+2026-03-23 12:00:00;Pull Workout;Lat Pulldown (Cable);2;32;kg;7;;;;0;;;1h 0m
+2026-03-24 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;9;kg;18;;;;0;;;1h 0m
+2026-03-24 12:00:00;Arms Workout;Triceps Pushdown (Cable);2;11;kg;11;;;;0;;;1h 0m
+2026-03-24 12:00:00;Arms Workout;Bicep Curl (Cable);1;45;kg;13;;;;0;;;1h 0m
+2026-03-24 12:00:00;Arms Workout;Bicep Curl (Cable);2;45;kg;11;;;;0;;;1h 0m
+2026-03-24 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;55;kg;15;;;;0;;;1h 0m
+2026-03-24 12:00:00;Arms Workout;Triceps Pushdown (Cable);2;55;kg;12;;;;0;;;1h 0m
+2026-03-24 12:00:00;Arms Workout;Preacher Curl (Dumbbell);1;7;kg;8;;;;0;;;1h 0m
+2026-03-24 12:00:00;Arms Workout;Preacher Curl (Dumbbell);2;7;kg;3;;;;0;;;1h 0m
+2026-03-26 12:00:00;Push Workout;Bench Press (Dumbbell);1;17;kg;9;;;;0;;;1h 0m
+2026-03-26 12:00:00;Push Workout;Bench Press (Dumbbell);2;15;kg;10;;;;0;;;1h 0m
+2026-03-26 12:00:00;Push Workout;Dumbbell Fly;1;70;kg;10;;;;0;;;1h 0m
+2026-03-26 12:00:00;Push Workout;Dumbbell Fly;2;70;kg;6;;;;0;;;1h 0m
+2026-03-26 12:00:00;Push Workout;Lateral Raise (Cable);1;9;kg;7;;;;0;;;1h 0m
+2026-03-26 12:00:00;Push Workout;Lateral Raise (Cable);2;9;kg;7;;;;0;;;1h 0m
+2026-03-26 12:00:00;Push Workout;Lateral Raise (Cable);3;7;kg;9;;;;0;;;1h 0m
+2026-03-26 12:00:00;Push Workout;Lateral Raise (Cable);4;7;kg;9;;;;0;;;1h 0m
+2026-03-26 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;21;kg;11;;;;0;;;1h 0m
+2026-03-26 12:00:00;Push Workout;Chest Press (Machine);1;36;kg;12;;;;0;;;1h 0m
+2026-03-26 12:00:00;Push Workout;Chest Press (Machine);2;36;kg;8;;;;0;;;1h 0m
+2026-03-26 12:00:00;Push Workout;Chest Press (Machine);3;4;kg;10;;;;0;;;1h 0m
+2026-03-30 12:00:00;Legs Workout;Leg Press;1;73;kg;17;;;;0;;;1h 0m
+2026-03-30 12:00:00;Legs Workout;Leg Press;2;73;kg;16;;;;0;;;1h 0m
+2026-03-30 12:00:00;Legs Workout;Leg Press;3;73;kg;12;;;;0;;;1h 0m
+2026-03-30 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;36;kg;10;;;;0;;;1h 0m
+2026-03-30 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;36;kg;8;;;;0;;;1h 0m
+2026-03-30 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;32;kg;9;;;;0;;;1h 0m
+2026-03-30 12:00:00;Legs Workout;Leg Extension (Machine);1;36;kg;11;;;;0;;;1h 0m
+2026-03-30 12:00:00;Legs Workout;Leg Extension (Machine);2;36;kg;9;;;;0;;;1h 0m
+2026-03-30 12:00:00;Legs Workout;Leg Extension (Machine);3;36;kg;7;;;;0;;;1h 0m
+2026-03-31 12:00:00;Pull Workout;Incline Bench Press (Dumbbell);1;17;kg;12;;;;0;;;1h 0m
+2026-03-31 12:00:00;Pull Workout;Incline Bench Press (Dumbbell);2;17;kg;8;;;;0;;;1h 0m
+2026-03-31 12:00:00;Pull Workout;Dumbbell Fly;1;70;kg;12;;;;0;;;1h 0m
+2026-03-31 12:00:00;Pull Workout;Dumbbell Fly;2;70;kg;8;;;;0;;;1h 0m
+2026-03-31 12:00:00;Pull Workout;Lateral Raise (Cable);1;9;kg;9;;;;0;;;1h 0m
+2026-03-31 12:00:00;Pull Workout;Lateral Raise (Cable);2;9;kg;9;;;;0;;;1h 0m
+2026-03-31 12:00:00;Pull Workout;Chest Press (Machine);1;36;kg;10;;;;0;;;1h 0m
+2026-04-01 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;11;kg;13;;;;0;;;1h 0m
+2026-04-01 12:00:00;Arms Workout;Triceps Pushdown (Cable);2;11;kg;9;;;;0;;;1h 0m
+2026-04-01 12:00:00;Arms Workout;Triceps Extension (Cable);1;60;kg;12;;;;0;;;1h 0m
+2026-04-01 12:00:00;Arms Workout;Triceps Extension (Cable);2;55;kg;12;;;;0;;;1h 0m
+2026-04-01 12:00:00;Arms Workout;Bicep Curl (Cable);1;45;kg;13;;;;0;;;1h 0m
+2026-04-01 12:00:00;Arms Workout;Bicep Curl (Cable);2;45;kg;11;;;;0;;;1h 0m
+2026-04-01 12:00:00;Arms Workout;Reverse Curl (Barbell);1;40;kg;7;;;;0;;;1h 0m
+2026-04-01 12:00:00;Arms Workout;Reverse Curl (Barbell);2;35;kg;7;;;;0;;;1h 0m
+2026-04-01 12:00:00;Arms Workout;Preacher Curl (Dumbbell);1;7;kg;4;;;;0;;;1h 0m
+2026-04-02 12:00:00;Pull Workout;Lat Pulldown (Cable);1;39;kg;10;;;;0;;;1h 0m
+2026-04-02 12:00:00;Pull Workout;Lat Pulldown (Cable);2;39;kg;7;;;;0;;;1h 0m
+2026-04-02 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;8;;;;0;;;1h 0m
+2026-04-02 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;6;;;;0;;;1h 0m
+2026-04-02 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;11;;;;0;;;1h 0m
+2026-04-02 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;11;;;;0;;;1h 0m
+2026-04-02 12:00:00;Pull Workout;Rear Delt Fly (Dumbbell);1;23;kg;7;;;;0;;;1h 0m
+2026-04-02 12:00:00;Pull Workout;Rear Delt Fly (Dumbbell);2;23;kg;6;;;;0;;;1h 0m
+2026-04-03 12:00:00;Custom Workout;Crunch;1;0;kg;14;;;;0;;;1h 0m
+2026-04-03 12:00:00;Custom Workout;Crunch;2;0;kg;11;;;;0;;;1h 0m
+2026-04-03 12:00:00;Custom Workout;Crunch;1;0;kg;10;;;;0;;;1h 0m
+2026-04-03 12:00:00;Custom Workout;Ab Wheel;1;0;kg;4;;;;0;;;1h 0m
+2026-04-03 12:00:00;Custom Workout;Ab Wheel;2;0;kg;4;;;;0;;;1h 0m
+2026-04-06 12:00:00;Pull Workout;Lat Pulldown (Cable);1;39;kg;9;;;;0;;;1h 0m
+2026-04-06 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;10;;;;0;;;1h 0m
+2026-04-06 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;6;;;;0;;;1h 0m
+2026-04-06 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;12;;;;0;;;1h 0m
+2026-04-06 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;8;;;;0;;;1h 0m
+2026-04-06 12:00:00;Pull Workout;Rear Delt Fly (Dumbbell);1;23;kg;11;;;;0;;;1h 0m
+2026-04-06 12:00:00;Pull Workout;Rear Delt Fly (Dumbbell);2;23;kg;9;;;;0;;;1h 0m
+2026-04-07 12:00:00;Legs Workout;Leg Press;1;80;kg;10;;;;0;;;1h 0m
+2026-04-07 12:00:00;Legs Workout;Leg Press;2;80;kg;9;;;;0;;;1h 0m
+2026-04-07 12:00:00;Legs Workout;Leg Press;3;73;kg;15;;;;0;;;1h 0m
+2026-04-07 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;36;kg;11;;;;0;;;1h 0m
+2026-04-07 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;36;kg;7;;;;0;;;1h 0m
+2026-04-07 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;32;kg;10;;;;0;;;1h 0m
+2026-04-07 12:00:00;Legs Workout;Leg Extension (Machine);1;36;kg;14;;;;0;;;1h 0m
+2026-04-07 12:00:00;Legs Workout;Leg Extension (Machine);2;36;kg;14;;;;0;;;1h 0m
+2026-04-07 12:00:00;Legs Workout;Leg Extension (Machine);3;36;kg;8;;;;0;;;1h 0m
+2026-04-08 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;20;kg;6;;;;0;;;1h 0m
+2026-04-08 12:00:00;Push Workout;Incline Bench Press (Dumbbell);2;17;kg;8;;;;0;;;1h 0m
+2026-04-08 12:00:00;Push Workout;Dumbbell Fly;1;70;kg;13;;;;0;;;1h 0m
+2026-04-08 12:00:00;Push Workout;Dumbbell Fly;2;70;kg;9;;;;0;;;1h 0m
+2026-04-08 12:00:00;Push Workout;Lateral Raise (Cable);1;9;kg;9;;;;0;;;1h 0m
+2026-04-08 12:00:00;Push Workout;Lateral Raise (Cable);2;9;kg;9;;;;0;;;1h 0m
+2026-04-08 12:00:00;Push Workout;Lateral Raise (Cable);3;9;kg;10;;;;0;;;1h 0m
+2026-04-08 12:00:00;Push Workout;Lateral Raise (Cable);4;9;kg;10;;;;0;;;1h 0m
+2026-04-08 12:00:00;Push Workout;Chest Press (Machine);1;36;kg;13;;;;0;;;1h 0m
+2026-04-08 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;23;kg;8;;;;0;;;1h 0m
+2026-04-09 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;11;kg;19;;;;0;;;1h 0m
+2026-04-09 12:00:00;Arms Workout;Triceps Pushdown (Cable);2;14;kg;10;;;;0;;;1h 0m
+2026-04-09 12:00:00;Arms Workout;Bicep Curl (Cable);1;45;kg;17;;;;0;;;1h 0m
+2026-04-09 12:00:00;Arms Workout;Bicep Curl (Cable);2;45;kg;13;;;;0;;;1h 0m
+2026-04-09 12:00:00;Arms Workout;Wrist Curl (Barbell);1;40;kg;10;;;;0;;;1h 0m
+2026-04-09 12:00:00;Arms Workout;Wrist Curl (Barbell);2;40;kg;9;;;;0;;;1h 0m
+2026-04-09 12:00:00;Arms Workout;Triceps Extension (Cable);1;60;kg;14;;;;0;;;1h 0m
+2026-04-09 12:00:00;Arms Workout;Triceps Extension (Cable);2;60;kg;8;;;;0;;;1h 0m
+2026-04-09 12:00:00;Arms Workout;Preacher Curl (Dumbbell);1;7;kg;7;;;;0;;;1h 0m
+2026-04-09 12:00:00;Arms Workout;Preacher Curl (Dumbbell);2;7;kg;5;;;;0;;;1h 0m
+2026-04-17 12:00:00;Custom Workout;Leg Press;1;80;kg;14;;;;0;;;1h 0m
+2026-04-17 12:00:00;Custom Workout;Triceps Pushdown (Cable);1;14;kg;14;;;;0;;;1h 0m
+2026-04-17 12:00:00;Custom Workout;Lateral Raise (Cable);1;9;kg;11;;;;0;;;1h 0m
+2026-04-17 12:00:00;Custom Workout;Dumbbell Fly;1;80;kg;14;;;;0;;;1h 0m
+2026-04-17 12:00:00;Custom Workout;Bicep Curl (Cable);1;50;kg;11;;;;0;;;1h 0m
+2026-04-20 12:00:00;Pull Workout;Lat Pulldown (Cable);1;45;kg;7;;;;0;;;1h 0m
+2026-04-20 12:00:00;Pull Workout;Lat Pulldown (Cable);2;39;kg;8;;;;0;;;1h 0m
+2026-04-20 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;9;;;;0;;;1h 0m
+2026-04-20 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;6;;;;0;;;1h 0m
+2026-04-20 12:00:00;Pull Workout;Preacher Curl (Machine);1;18;kg;8;;;;0;;;1h 0m
+2026-04-20 12:00:00;Pull Workout;Preacher Curl (Machine);2;18;kg;4;;;;0;;;1h 0m
+2026-04-20 12:00:00;Pull Workout;Lat Pulldown (Cable);1;32;kg;9;;;;0;;;1h 0m
+2026-04-20 12:00:00;Pull Workout;Lat Pulldown (Cable);2;32;kg;8;;;;0;;;1h 0m
+2026-04-21 12:00:00;Legs Workout;Leg Press;1;80;kg;11;;;;0;;;1h 0m
+2026-04-21 12:00:00;Legs Workout;Leg Press;2;73;kg;14;;;;0;;;1h 0m
+2026-04-21 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;36;kg;10;;;;0;;;1h 0m
+2026-04-21 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;32;kg;11;;;;0;;;1h 0m
+2026-04-21 12:00:00;Legs Workout;Leg Extension (Machine);1;41;kg;8;;;;0;;;1h 0m
+2026-04-21 12:00:00;Legs Workout;Leg Extension (Machine);2;36;kg;11;;;;0;;;1h 0m
+2026-04-23 12:00:00;Push Workout;Bench Press (Dumbbell);1;17;kg;9;;;;0;;;1h 0m
+2026-04-23 12:00:00;Push Workout;Lateral Raise (Cable);1;9;kg;9;;;;0;;;1h 0m
+2026-04-23 12:00:00;Push Workout;Lateral Raise (Cable);2;9;kg;9;;;;0;;;1h 0m
+2026-04-23 12:00:00;Push Workout;Lateral Raise (Cable);3;9;kg;6;;;;0;;;1h 0m
+2026-04-23 12:00:00;Push Workout;Dumbbell Fly;1;90;kg;10;;;;0;;;1h 0m
+2026-04-23 12:00:00;Push Workout;Dumbbell Fly;2;80;kg;8;;;;0;;;1h 0m
+2026-04-23 12:00:00;Push Workout;Chest Press (Machine);1;36;kg;9;;;;0;;;1h 0m
+2026-04-23 12:00:00;Push Workout;Chest Press (Machine);2;36;kg;8;;;;0;;;1h 0m
+2026-04-23 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;23;kg;8;;;;0;;;1h 0m
+2026-04-24 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;14;kg;13;;;;0;;;1h 0m
+2026-04-24 12:00:00;Arms Workout;Triceps Pushdown (Cable);2;14;kg;13;;;;0;;;1h 0m
+2026-04-24 12:00:00;Arms Workout;Triceps Pushdown (Cable);3;14;kg;9;;;;0;;;1h 0m
+2026-04-24 12:00:00;Arms Workout;Bicep Curl (Cable);1;50;kg;15;;;;0;;;1h 0m
+2026-04-24 12:00:00;Arms Workout;Bicep Curl (Cable);2;50;kg;10;;;;0;;;1h 0m
+2026-04-24 12:00:00;Arms Workout;Wrist Curl (Barbell);1;40;kg;10;;;;0;;;1h 0m
+2026-04-24 12:00:00;Arms Workout;Wrist Curl (Barbell);2;40;kg;7;;;;0;;;1h 0m
+2026-04-24 12:00:00;Arms Workout;Triceps Extension (Cable);1;60;kg;17;;;;0;;;1h 0m
+2026-04-24 12:00:00;Arms Workout;Triceps Extension (Cable);2;60;kg;11;;;;0;;;1h 0m
+2026-04-27 12:00:00;Pull Workout;Lat Pulldown (Cable);1;45;kg;7;;;;0;;;1h 0m
+2026-04-27 12:00:00;Pull Workout;Lat Pulldown (Cable);2;39;kg;7;;;;0;;;1h 0m
+2026-04-27 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;8;;;;0;;;1h 0m
+2026-04-27 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;5;;;;0;;;1h 0m
+2026-04-27 12:00:00;Pull Workout;Preacher Curl (Barbell);1;15;kg;11;;;;0;;;1h 0m
+2026-04-27 12:00:00;Pull Workout;Preacher Curl (Barbell);2;15;kg;8;;;;0;;;1h 0m
+2026-04-27 12:00:00;Pull Workout;Seated Cable Row;1;39;kg;7;;;;0;;;1h 0m
+2026-04-27 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;7;;;;0;;;1h 0m
+2026-04-27 12:00:00;Pull Workout;Seated Calf Raise (Machine);1;10;kg;20;;;;0;;;1h 0m
+2026-04-27 12:00:00;Pull Workout;Seated Calf Raise (Machine);2;10;kg;18;;;;0;;;1h 0m
+2026-04-28 12:00:00;Legs Workout;Leg Press;1;86;kg;11;;;;0;;;1h 0m
+2026-04-28 12:00:00;Legs Workout;Leg Press;2;80;kg;14;;;;0;;;1h 0m
+2026-04-28 12:00:00;Legs Workout;Leg Press;3;73;kg;16;;;;0;;;1h 0m
+2026-04-28 12:00:00;Legs Workout;Leg Extension (Machine);1;41;kg;10;;;;0;;;1h 0m
+2026-04-28 12:00:00;Legs Workout;Leg Extension (Machine);2;41;kg;10;;;;0;;;1h 0m
+2026-04-28 12:00:00;Legs Workout;Leg Extension (Machine);3;36;kg;12;;;;0;;;1h 0m
+2026-04-28 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;36;kg;11;;;;0;;;1h 0m
+2026-04-28 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;36;kg;6;;;;0;;;1h 0m
+2026-04-28 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;32;kg;11;;;;0;;;1h 0m
+2026-04-29 12:00:00;Push Workout;Incline Bench Press (Dumbbell);1;20;kg;8;;;;0;;;1h 0m
+2026-04-29 12:00:00;Push Workout;Incline Bench Press (Dumbbell);2;17;kg;10;;;;0;;;1h 0m
+2026-04-29 12:00:00;Push Workout;Lateral Raise (Cable);1;9;kg;10;;;;0;;;1h 0m
+2026-04-29 12:00:00;Push Workout;Lateral Raise (Cable);2;9;kg;10;;;;0;;;1h 0m
+2026-04-29 12:00:00;Push Workout;Lateral Raise (Cable);3;9;kg;7;;;;0;;;1h 0m
+2026-04-29 12:00:00;Push Workout;Dumbbell Fly;1;90;kg;11;;;;0;;;1h 0m
+2026-04-29 12:00:00;Push Workout;Dumbbell Fly;2;80;kg;7;;;;0;;;1h 0m
+2026-04-29 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;23;kg;12;;;;0;;;1h 0m
+2026-04-29 12:00:00;Push Workout;Lat Pulldown (Cable);1;39;kg;8;;;;0;;;1h 0m
+2026-04-30 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;14;kg;10;;;;0;;;1h 0m
+2026-04-30 12:00:00;Arms Workout;Bicep Curl (Cable);1;55;kg;14;;;;0;;;1h 0m
+2026-04-30 12:00:00;Arms Workout;Bicep Curl (Cable);2;50;kg;13;;;;0;;;1h 0m
+2026-04-30 12:00:00;Arms Workout;Reverse Curl (Barbell);1;40;kg;9;;;;0;;;1h 0m
+2026-04-30 12:00:00;Arms Workout;Reverse Curl (Barbell);2;35;kg;12;;;;0;;;1h 0m
+2026-05-07 12:00:00;Custom Workout;Leg Press;1;86;kg;15;;;;0;;;1h 0m
+2026-05-07 12:00:00;Custom Workout;Leg Press;2;80;kg;12;;;;0;;;1h 0m
+2026-05-07 12:00:00;Custom Workout;Leg Extension (Machine);1;41;kg;13;;;;0;;;1h 0m
+2026-05-07 12:00:00;Custom Workout;Leg Extension (Machine);2;41;kg;8;;;;0;;;1h 0m
+2026-05-07 12:00:00;Custom Workout;Seated Leg Curl (Machine);1;36;kg;12;;;;0;;;1h 0m
+2026-05-07 12:00:00;Custom Workout;Seated Leg Curl (Machine);2;36;kg;10;;;;0;;;1h 0m
+2026-05-07 12:00:00;Custom Workout;Lat Pulldown (Cable);1;45;kg;8;;;;0;;;1h 0m
+2026-05-07 12:00:00;Custom Workout;Lat Pulldown (Cable);2;39;kg;10;;;;0;;;1h 0m
+2026-05-07 12:00:00;Custom Workout;Bicep Curl (Cable);1;55;kg;12;;;;0;;;1h 0m
+2026-05-07 12:00:00;Custom Workout;Bicep Curl (Cable);2;55;kg;8;;;;0;;;1h 0m
+2026-05-08 12:00:00;Push Workout;Bench Press (Dumbbell);1;20;kg;9;;;;0;;;1h 0m
+2026-05-08 12:00:00;Push Workout;Bench Press (Dumbbell);2;17;kg;10;;;;0;;;1h 0m
+2026-05-08 12:00:00;Push Workout;Lateral Raise (Cable);1;9;kg;11;;;;0;;;1h 0m
+2026-05-08 12:00:00;Push Workout;Lateral Raise (Cable);2;9;kg;8;;;;0;;;1h 0m
+2026-05-08 12:00:00;Push Workout;Triceps Pushdown (Cable);1;14;kg;15;;;;0;;;1h 0m
+2026-05-08 12:00:00;Push Workout;Triceps Pushdown (Cable);2;14;kg;9;;;;0;;;1h 0m
+2026-05-08 12:00:00;Push Workout;Dumbbell Fly;1;90;kg;11;;;;0;;;1h 0m
+2026-05-08 12:00:00;Push Workout;Dumbbell Fly;2;80;kg;8;;;;0;;;1h 0m
+2026-05-08 12:00:00;Push Workout;Chest Press (Machine);1;36;kg;9;;;;0;;;1h 0m
+2026-05-11 12:00:00;Pull Workout;Lat Pulldown (Cable);1;45;kg;8;;;;0;;;1h 0m
+2026-05-11 12:00:00;Pull Workout;Lat Pulldown (Cable);2;39;kg;10;;;;0;;;1h 0m
+2026-05-11 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;8;;;;0;;;1h 0m
+2026-05-11 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;6;;;;0;;;1h 0m
+2026-05-11 12:00:00;Pull Workout;Preacher Curl (Barbell);1;15;kg;12;;;;0;;;1h 0m
+2026-05-11 12:00:00;Pull Workout;Preacher Curl (Barbell);2;15;kg;6;;;;0;;;1h 0m
+2026-05-11 12:00:00;Pull Workout;Seated Calf Raise (Machine);1;10;kg;23;;;;0;;;1h 0m
+2026-05-11 12:00:00;Pull Workout;Seated Calf Raise (Machine);2;10;kg;23;;;;0;;;1h 0m
+2026-05-11 12:00:00;Pull Workout;Lat Pulldown (Cable);1;39;kg;10;;;;0;;;1h 0m
+2026-05-11 12:00:00;Pull Workout;Lat Pulldown (Cable);2;32;kg;8;;;;0;;;1h 0m
+2026-05-13 12:00:00;Arms Workout;Triceps Pushdown (Cable);1;14;kg;17;;;;0;;;1h 0m
+2026-05-13 12:00:00;Arms Workout;Triceps Pushdown (Cable);2;14;kg;11;;;;0;;;1h 0m
+2026-05-13 12:00:00;Arms Workout;Bicep Curl (Cable);1;55;kg;16;;;;0;;;1h 0m
+2026-05-13 12:00:00;Arms Workout;Bicep Curl (Cable);2;50;kg;13;;;;0;;;1h 0m
+2026-05-13 12:00:00;Arms Workout;Reverse Curl (Barbell);1;40;kg;12;;;;0;;;1h 0m
+2026-05-13 12:00:00;Arms Workout;Reverse Curl (Barbell);2;35;kg;13;;;;0;;;1h 0m
+2026-05-13 12:00:00;Arms Workout;Triceps Extension (Cable);1;70;kg;14;;;;0;;;1h 0m
+2026-05-13 12:00:00;Arms Workout;Triceps Extension (Cable);2;60;kg;14;;;;0;;;1h 0m
+2026-05-13 12:00:00;Arms Workout;Wrist Curl (Barbell);1;39;kg;9;;;;0;;;1h 0m
+2026-05-14 12:00:00;Push Workout;Bench Press (Dumbbell);1;17;kg;14;;;;0;;;1h 0m
+2026-05-14 12:00:00;Push Workout;Bench Press (Dumbbell);2;17;kg;7;;;;0;;;1h 0m
+2026-05-14 12:00:00;Push Workout;Lateral Raise (Cable);1;9;kg;9;;;;0;;;1h 0m
+2026-05-14 12:00:00;Push Workout;Lateral Raise (Cable);2;9;kg;7;;;;0;;;1h 0m
+2026-05-14 12:00:00;Push Workout;Dumbbell Fly;1;90;kg;12;;;;0;;;1h 0m
+2026-05-14 12:00:00;Push Workout;Dumbbell Fly;2;80;kg;8;;;;0;;;1h 0m
+2026-05-14 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;23;kg;11;;;;0;;;1h 0m
+2026-05-15 12:00:00;Legs Workout;Leg Press;1;86;kg;16;;;;0;;;1h 0m
+2026-05-15 12:00:00;Legs Workout;Leg Press;2;80;kg;19;;;;0;;;1h 0m
+2026-05-15 12:00:00;Legs Workout;Leg Extension (Machine);1;41;kg;10;;;;0;;;1h 0m
+2026-05-15 12:00:00;Legs Workout;Leg Extension (Machine);2;36;kg;14;;;;0;;;1h 0m
+2026-05-15 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;36;kg;10;;;;0;;;1h 0m
+2026-05-15 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;36;kg;7;;;;0;;;1h 0m
+2026-05-15 12:00:00;Legs Workout;Seated Leg Curl (Machine);3;32;kg;13;;;;0;;;1h 0m
+2026-05-18 12:00:00;Pull Workout;Lat Pulldown (Cable);1;45;kg;9;;;;0;;;1h 0m
+2026-05-18 12:00:00;Pull Workout;Lat Pulldown (Cable);2;39;kg;9;;;;0;;;1h 0m
+2026-05-18 12:00:00;Pull Workout;Seated Cable Row;1;32;kg;10;;;;0;;;1h 0m
+2026-05-18 12:00:00;Pull Workout;Seated Cable Row;2;32;kg;6;;;;0;;;1h 0m
+2026-05-18 12:00:00;Pull Workout;Preacher Curl (Barbell);1;15;kg;9;;;;0;;;1h 0m
+2026-05-18 12:00:00;Pull Workout;Preacher Curl (Barbell);2;15;kg;10;;;;0;;;1h 0m
+2026-05-18 12:00:00;Pull Workout;Bicep Curl (Cable);1;55;kg;10;;;;0;;;1h 0m
+2026-05-18 12:00:00;Pull Workout;Bicep Curl (Cable);2;50;kg;9;;;;0;;;1h 0m
+2026-05-18 12:00:00;Pull Workout;Seated Calf Raise (Machine);1;15;kg;20;;;;0;;;1h 0m
+2026-05-18 12:00:00;Pull Workout;Seated Calf Raise (Machine);2;15;kg;20;;;;0;;;1h 0m
+2026-05-18 12:00:00;Pull Workout;Crunch;1;0;kg;10;;;;0;;;1h 0m
+2026-05-18 12:00:00;Pull Workout;Lat Pulldown (Cable);1;39;kg;10;;;;0;;;1h 0m
+2026-05-18 12:00:00;Pull Workout;Lat Pulldown (Cable);2;32;kg;10;;;;0;;;1h 0m
+2026-05-19 12:00:00;Legs Workout;Leg Press;1;86;kg;16;;;;0;;;1h 0m
+2026-05-19 12:00:00;Legs Workout;Leg Press;2;80;kg;17;;;;0;;;1h 0m
+2026-05-19 12:00:00;Legs Workout;Leg Extension (Machine);1;45;kg;10;;;;0;;;1h 0m
+2026-05-19 12:00:00;Legs Workout;Leg Extension (Machine);2;45;kg;8;;;;0;;;1h 0m
+2026-05-19 12:00:00;Legs Workout;Leg Extension (Machine);3;41;kg;9;;;;0;;;1h 0m
+2026-05-19 12:00:00;Legs Workout;Seated Leg Curl (Machine);1;36;kg;12;;;;0;;;1h 0m
+2026-05-19 12:00:00;Legs Workout;Seated Leg Curl (Machine);2;32;kg;14;;;;0;;;1h 0m
+2026-05-19 12:00:00;Legs Workout;Lateral Raise (Cable);1;9;kg;15;;;;0;;;1h 0m
+2026-05-19 12:00:00;Legs Workout;Lateral Raise (Cable);2;9;kg;10;;;;0;;;1h 0m
+2026-05-19 12:00:00;Legs Workout;Shoulder Press (Dumbbell);1;27;kg;11;;;;0;;;1h 0m
+2026-05-29 12:00:00;Push Workout;Bench Press (Dumbbell);1;17;kg;10;;;;0;;;1h 0m
+2026-05-29 12:00:00;Push Workout;Bench Press (Dumbbell);2;17;kg;11;;;;0;;;1h 0m
+2026-05-29 12:00:00;Push Workout;Shoulder Press (Dumbbell);1;27;kg;9;;;;0;;;1h 0m
+2026-05-29 12:00:00;Push Workout;Shoulder Press (Dumbbell);2;27;kg;5;;;;0;;;1h 0m
+2026-05-29 12:00:00;Push Workout;Lat Pulldown (Cable);1;45;kg;8;;;;0;;;1h 0m
+2026-05-29 12:00:00;Push Workout;Lat Pulldown (Cable);2;39;kg;8;;;;0;;;1h 0m
+2026-05-29 12:00:00;Push Workout;Triceps Extension (Cable);1;70;kg;10;;;;0;;;1h 0m
+2026-05-29 12:00:00;Push Workout;Triceps Extension (Cable);2;60;kg;10;;;;0;;;1h 0m
+2026-05-29 12:00:00;Push Workout;Bicep Curl (Cable);1;55;kg;13;;;;0;;;1h 0m
+2026-05-29 12:00:00;Push Workout;Bicep Curl (Cable);2;50;kg;10;;;;0;;;1h 0m
+2026-05-29 12:00:00;Push Workout;Seated Leg Curl (Machine);1;42;kg;11;;;;0;;;1h 0m
+2026-05-29 12:00:00;Push Workout;Seated Leg Curl (Machine);2;41;kg;10;;;;0;;;1h 0m
+2026-06-04 12:00:00;Push Workout;Bench Press (Dumbbell);1;17;kg;10;;;;0;;;1h 0m
+2026-06-04 12:00:00;Push Workout;Bench Press (Dumbbell);2;17;kg;6;;;;0;;;1h 0m
+2026-06-04 12:00:00;Push Workout;Leg Extension (Machine);1;45;kg;14;;;;0;;;1h 0m
+2026-06-04 12:00:00;Push Workout;Leg Extension (Machine);2;45;kg;9;;;;0;;;1h 0m
+2026-06-04 12:00:00;Push Workout;Lateral Raise (Cable);1;9;kg;11;;;;0;;;1h 0m
+2026-06-04 12:00:00;Push Workout;Lateral Raise (Cable);2;9;kg;9;;;;0;;;1h 0m
+2026-06-04 12:00:00;Push Workout;Triceps Pushdown (Cable);1;14;kg;14;;;;0;;;1h 0m
+2026-06-04 12:00:00;Push Workout;Triceps Pushdown (Cable);2;14;kg;10;;;;0;;;1h 0m
+2026-06-04 12:00:00;Push Workout;Dumbbell Fly;1;90;kg;10;;;;0;;;1h 0m
+2026-06-04 12:00:00;Push Workout;Dumbbell Fly;2;80;kg;10;;;;0;;;1h 0m
+2026-06-04 12:00:00;Push Workout;Triceps Extension (Cable);1;32;kg;10;;;;0;;;1h 0m
+2026-06-04 12:00:00;Push Workout;Triceps Extension (Cable);2;27;kg;14;;;;0;;;1h 0m
+2026-06-10 12:00:00;Arms Workout;Bicep Curl (Cable);1;55;kg;14;;;;0;;;1h 0m
+2026-06-10 12:00:00;Arms Workout;Bicep Curl (Cable);2;50;kg;13;;;;0;;;1h 0m
+2026-06-10 12:00:00;Arms Workout;Wrist Curl (Barbell);1;45;kg;8;;;;0;;;1h 0m
+2026-06-10 12:00:00;Arms Workout;Wrist Curl (Barbell);2;40;kg;8;;;;0;;;1h 0m
+2026-06-10 12:00:00;Arms Workout;Triceps Extension (Cable);1;70;kg;14;;;;0;;;1h 0m
+2026-06-10 12:00:00;Arms Workout;Triceps Extension (Cable);2;60;kg;14;;;;0;;;1h 0m
+2026-06-10 12:00:00;Arms Workout;Lat Pulldown (Cable);1;39;kg;12;;;;0;;;1h 0m
+2026-06-11 12:00:00;Push Workout;Bench Press (Dumbbell);1;17;kg;7;;;;0;;;1h 0m
+2026-06-11 12:00:00;Push Workout;Bench Press (Dumbbell);2;17;kg;5;;;;0;;;1h 0m
+2026-06-11 12:00:00;Push Workout;Lateral Raise (Cable);1;9;kg;12;;;;0;;;1h 0m
+2026-06-11 12:00:00;Push Workout;Lateral Raise (Cable);2;9;kg;10;;;;0;;;1h 0m
+2026-06-11 12:00:00;Push Workout;Dumbbell Fly;1;90;kg;12;;;;0;;;1h 0m
+2026-06-11 12:00:00;Push Workout;Dumbbell Fly;2;80;kg;9;;;;0;;;1h 0m
+2026-06-11 12:00:00;Push Workout;Back Extension;1;0;kg;7;;;;0;;;1h 0m
+2026-06-11 12:00:00;Push Workout;Back Extension;2;0;kg;6;;;;0;;;1h 0m
+2026-06-11 12:00:00;Push Workout;Chest Press (Machine);1;41;kg;7;;;;0;;;1h 0m
+2026-06-11 12:00:00;Push Workout;Chest Press (Machine);2;36;kg;8;;;;0;;;1h 0m
+2026-06-12 12:00:00;Pull Workout;Lat Pulldown (Cable);1;42;kg;16;;;;0;;;1h 0m
+2026-06-12 12:00:00;Pull Workout;Lat Pulldown (Cable);2;49;kg;9;;;;0;;;1h 0m
+2026-06-12 12:00:00;Pull Workout;Seated Cable Row;1;51;kg;15;;;;0;;;1h 0m
+2026-06-12 12:00:00;Pull Workout;Seated Cable Row;2;51;kg;11;;;;0;;;1h 0m
+2026-06-12 12:00:00;Pull Workout;Row (Machine);1;40;kg;11;;;;0;;;1h 0m
+2026-06-12 12:00:00;Pull Workout;Row (Machine);2;40;kg;10;;;;0;;;1h 0m
+2026-06-12 12:00:00;Pull Workout;Preacher Curl (Barbell);1;12;kg;15;;;;0;;;1h 0m
+2026-06-12 12:00:00;Pull Workout;Preacher Curl (Barbell);2;15;kg;7;;;;0;;;1h 0m

@@ -1,0 +1,31 @@
+Arms - Arms
+Back - Pull
+Back and B - Pull
+Back and abs - Custom
+Bench Press - Push | Insert this line in raw lines
+Bench press - Push | Insert this line in raw lines
+Bentover Vertical pull - Pull | Insert this line in raw lines
+Chest - Push | Insert this line in raw lines
+Chest And Shoulder - Push
+Chest And Shoulder - Push
+Chest shoulder - Push
+Full body - Custom
+Incline bench - Push | Insert this line to raw lines
+Leg Press - Legs | Insert this line to raw lines
+Lega - Legs
+Legs - Legs
+Legs (Adjust seat) 3.5 holes visible - Legs
+Legs + Back - Custom
+Puhsups - Push | Insert this line in raw lines
+Pull - Pull
+Pull + Legs - Custom
+Pull Workout - Pull
+Pull ups - Pull | Insert this line to raw lines
+Pullups - Pull | Insert this line to raw lines
+Push - Push | Insert this line in raw lines
+Push-ups - Push | Insert this line in raw lines
+Pushups - Push | Insert this line in raw lines
+Squats - Legs | Insert this line in raw lines
+Upper - Custom
+Weight : 74.5 kg - Ignore
+Weight : 75.2 - Ignore
